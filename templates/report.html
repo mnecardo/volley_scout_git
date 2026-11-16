@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="it">
+<head>
+    <meta charset="utf-8">
+    <title>Report Partita - Volley Scout</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .report-container { max-width: 1000px; margin: auto; padding: 20px; }
+        .mode-selector { margin-bottom: 20px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+        .mode-selector button { padding: 8px 16px; font-weight: bold; cursor: pointer; border-radius: 8px; border: none; background: #e3e9ed; }
+        .mode-selector button.active { background: #176b45; color: #fff; }
+        .simple-view, .full-view { display: none; }
+        .simple-view.active, .full-view.active { display: block; }
+        table.report-table { width: 100%; border-collapse: collapse; margin-top: 10px; background: #fff; }
+        table.report-table th, table.report-table td { border: 1px solid #d9dfe3; padding: 8px 12px; text-align: center; }
+        table.report-table th:first-child, table.report-table td:first-child { text-align: left; }
+        :root[data-theme="dark"] table.report-table { background: #1b2630; color: #e8eef2; }
+        :root[data-theme="dark"] table.report-table th, :root[data-theme="dark"] table.report-table td { border-color: #42515b; }
+    </style>
+</head>
+<body>
+<main class="report-container">
+    <h1>Report Partita: {{ team.get('team_name', 'Squadra') if team is mapping else team.team_name }}</h1>
+
+    <!-- Selettore Modalità Report -->
+    <div class="mode-selector">
+        <button type="button" id="btnSimple" class="active" onclick="switchReportMode('simple')">Vista Semplice (Punti & Errori)</button>
+        <button type="button" id="btnFull" onclick="switchReportMode('full')">Vista Completa (Dettaglio Tecnica)</button>
+        <a href="/" class="button" style="margin-left: auto; background: #34444f; color: #fff; text-decoration: none; display: inline-flex; align-items: center; padding: 8px 13px; border-radius: 8px;">← Torna al campo</a>
+    </div>
+
+    <!-- VISTA SEMPLICE: Punti e Errori calcolati dai codici di scout (#, -, =) -->
+    <section id="simpleView" class="simple-view active">
+        <h2>Riepilogo Semplice per Set</h2>
+        <table class="report-table">
+            <thead>
+                <tr>
+                    <th>Giocatore</th>
+                    {% if state and state.get('sets_history') %}
+                        {% for set_item in state.sets_history %}
+                            <th>Set {{ loop.index }}<br><small style="font-weight:normal; font-size:0.75rem;">(Punti / Errori)</small></th>
+                        {% endfor %}
+                    {% else %}
+                        <th>Set Corrente<br><small style="font-weight:normal; font-size:0.75rem;">(Punti / Errori)</small></th>
+                    {% endif %}
+                    <th>Totale Match</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for player_id, pdata in stats.items() %}
+                <tr>
+                    <td><b>#{{ pdata.get('number', '') }}</b> {{ pdata.get('name', player_id) }}</td>
+                    
+                    <!-- CALCOLO PUNTI ED ERRORI DAI CODICI DI SCOUT -->
+                    {% set ns = namespace(tot_pts=0, tot_err=0) %}
+                    
+                    {% for skill_name, codes in pdata.items() %}
+                        {% if codes is mapping %}
+                            {% set s_name = skill_name | lower %}
+                            <!-- Punti (# nei fondamentali d'attacco, battuta, muro o simili) -->
+                            {% if 'atk' in s_name or 'attacco' in s_name or 'serv' in s_name or 'battuta' in s_name or 'blk' in s_name or 'muro' in s_name %}
+                                {% set ns.tot_pts = ns.tot_pts + (codes.get('#', 0) | int) %}
+                            {% endif %}
+                            <!-- Errori (- e =) in tutti i fondamentali -->
+                            {% set errs = (codes.get('-', 0) | int) + (codes.get('=', 0) | int) %}
+                            {% set ns.tot_err = ns.tot_err + errs %}
+                        {% endif %}
+                    {% endfor %}
+
+                    {% if state and state.get('sets_history') %}
+                        {% for set_item in state.sets_history %}
+                            {% set breakdown = pdata.get('sets_breakdown', {}) %}
+                            {% set s_stats = breakdown.get(loop.index0, {}) if breakdown else {} %}
+                            {% set s_p = s_stats.get('points', 0) %}
+                            {% set s_e = s_stats.get('errors', 0) %}
+                            <td>
+                                <span style="color: #228b57; font-weight: bold;">+{{ s_p }}</span> / 
+                                <span style="color: #b33a3a; font-weight: bold;">-{{ s_e }}</span>
+                            </td>
+                        {% endfor %}
+                    {% else %}
+                        <td>
+                            <span style="color: #228b57; font-weight: bold;">+{{ ns.tot_pts }}</span> / 
+                            <span style="color: #b33a3a; font-weight: bold;">-{{ ns.tot_err }}</span>
+                        </td>
+                    {% endif %}
+
+                    <td>
+                        <b style="color: #228b57;">+{{ ns.tot_pts }}</b> / 
+                        <b style="color: #b33a3a;">-{{ ns.tot_err }}</b>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </section>
+
+    <!-- VISTA COMPLETA (Dettaglio tecnici) -->
+    <section id="fullView" class="full-view">
+        <h2>Report Dettagliato Completo</h2>
+        <table class="report-table">
+            <thead>
+                <tr>
+                    <th>Giocatore</th>
+                    <th>Battuta (+/err)</th>
+                    <th>Ricezione (+/err)</th>
+                    <th>Attacco (+/err)</th>
+                    <th>Muro (+/err)</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for player_id, pdata in stats.items() %}
+                <tr>
+                    <td><b>#{{ pdata.get('number', '') }}</b> {{ pdata.get('name', player_id) }}</td>
+                    {% set serv = pdata.get('Servizio', pdata.get('Serv', pdata.get('Battuta', {}))) %}
+                    {% set rec = pdata.get('Reception', pdata.get('Rec', {})) %}
+                    {% set atk = pdata.get('Attack', pdata.get('Atk', pdata.get('Attacco', {}))) %}
+                    {% set blk = pdata.get('Block', pdata.get('Blk', pdata.get('Muro', {}))) %}
+                    
+                    <td>+{{ serv.get('#', 0) }} / -{{ (serv.get('-', 0) | int) + (serv.get('=', 0) | int) }}</td>
+                    <td>+{{ rec.get('+', 0) }} / -{{ (rec.get('-', 0) | int) + (rec.get('=', 0) | int) }}</td>
+                    <td>+{{ atk.get('#', 0) }} / -{{ (atk.get('-', 0) | int) + (atk.get('=', 0) | int) }}</td>
+                    <td>+{{ blk.get('#', 0) }} / -{{ (blk.get('-', 0) | int) + (blk.get('=', 0) | int) }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </section>
+
+</main>
+
+<script>
+    function switchReportMode(mode) {
+        const simpleSec = document.getElementById('simpleView');
+        const fullSec = document.getElementById('fullView');
+        const btnSimple = document.getElementById('btnSimple');
+        const btnFull = document.getElementById('btnFull');
+
+        if (mode === 'simple') {
+            simpleSec.classList.add('active');
+            fullSec.classList.remove('active');
+            btnSimple.classList.add('active');
+            btnFull.classList.remove('active');
+        } else {
+            fullSec.classList.add('active');
+            simpleSec.classList.remove('active');
+            btnFull.classList.add('active');
+            btnSimple.classList.remove('active');
+        }
+    }
+</script>
+</body>
+</html>

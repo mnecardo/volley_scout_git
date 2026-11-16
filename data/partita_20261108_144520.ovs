@@ -1,0 +1,491 @@
+{
+  "file_format": "volley-scout-ovs",
+  "file_format_version": "1.0",
+  "generator": {
+    "name": "Volley Scout",
+    "version": "1.1",
+    "created_at": "2026-11-08T14:45:20"
+  },
+  "match": {
+    "home_team": "Mia Squadra",
+    "visiting_team": "Avversari",
+    "current_set": 1,
+    "current_score": {
+      "home": 2,
+      "visiting": 2
+    },
+    "set_scores": []
+  },
+  "roster": [
+    {
+      "number": 7,
+      "name": "Maffezzoni",
+      "role": "Schiacciatore"
+    },
+    {
+      "number": 10,
+      "name": "Casazza",
+      "role": "Centrale"
+    },
+    {
+      "number": 12,
+      "name": "Agoglia",
+      "role": "Opposto"
+    },
+    {
+      "number": 2,
+      "name": "Siano",
+      "role": "Schiacciatore"
+    },
+    {
+      "number": 15,
+      "name": "Sgamuffa",
+      "role": "Libero"
+    },
+    {
+      "number": 4,
+      "name": "Necardo",
+      "role": "Palleggiatore"
+    },
+    {
+      "number": 8,
+      "name": "Carioti",
+      "role": "Centrale"
+    },
+    {
+      "number": 11,
+      "name": "Bonifacio",
+      "role": "Libero"
+    },
+    {
+      "number": 13,
+      "name": "Minniti",
+      "role": "Libero"
+    },
+    {
+      "number": 14,
+      "name": "Feliziani",
+      "role": "Libero"
+    },
+    {
+      "number": 16,
+      "name": "Trovato",
+      "role": "Libero"
+    },
+    {
+      "number": 17,
+      "name": "Bona",
+      "role": "Libero"
+    },
+    {
+      "number": 18,
+      "name": "Angelucci",
+      "role": "Libero"
+    },
+    {
+      "number": 19,
+      "name": "Gallo",
+      "role": "Libero"
+    }
+  ],
+  "starting_lineup": {
+    "Z4": 7,
+    "Z3": 10,
+    "Z2": 12,
+    "Z5": 2,
+    "Z6": 15,
+    "Z1": 4
+  },
+  "current_state": {
+    "court": {
+      "Z1": {
+        "number": 10,
+        "name": "Casazza",
+        "role": "Centrale"
+      },
+      "Z2": {
+        "number": 16,
+        "name": "Trovato",
+        "role": "Libero"
+      },
+      "Z3": {
+        "number": 11,
+        "name": "Bonifacio",
+        "role": "Libero"
+      },
+      "Z4": {
+        "number": 4,
+        "name": "Necardo",
+        "role": "Palleggiatore"
+      },
+      "Z5": {
+        "number": 2,
+        "name": "Siano",
+        "role": "Schiacciatore"
+      },
+      "Z6": {
+        "number": 8,
+        "name": "Carioti",
+        "role": "Centrale"
+      }
+    },
+    "bench": [
+      {
+        "number": 7,
+        "name": "Maffezzoni",
+        "role": "Schiacciatore"
+      },
+      {
+        "number": 12,
+        "name": "Agoglia",
+        "role": "Opposto"
+      },
+      {
+        "number": 15,
+        "name": "Sgamuffa",
+        "role": "Libero"
+      },
+      {
+        "number": 13,
+        "name": "Minniti",
+        "role": "Libero"
+      },
+      {
+        "number": 14,
+        "name": "Feliziani",
+        "role": "Libero"
+      },
+      {
+        "number": 17,
+        "name": "Bona",
+        "role": "Libero"
+      },
+      {
+        "number": 18,
+        "name": "Angelucci",
+        "role": "Libero"
+      },
+      {
+        "number": 19,
+        "name": "Gallo",
+        "role": "Libero"
+      }
+    ]
+  },
+  "plays": [
+    {
+      "set": 1,
+      "kind": "set_lineup",
+      "lineup": {
+        "Z1": {
+          "number": 11,
+          "name": "Bonifacio",
+          "role": "Libero"
+        },
+        "Z2": {
+          "number": 4,
+          "name": "Necardo",
+          "role": "Palleggiatore"
+        },
+        "Z3": {
+          "number": 2,
+          "name": "Siano",
+          "role": "Schiacciatore"
+        },
+        "Z4": {
+          "number": 8,
+          "name": "Carioti",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 10,
+          "name": "Casazza",
+          "role": "Centrale"
+        },
+        "Z6": {
+          "number": 13,
+          "name": "Minniti",
+          "role": "Libero"
+        }
+      },
+      "before_court": {
+        "Z4": {
+          "number": 7,
+          "name": "Maffezzoni",
+          "role": "Schiacciatore"
+        },
+        "Z3": {
+          "number": 10,
+          "name": "Casazza",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 12,
+          "name": "Agoglia",
+          "role": "Opposto"
+        },
+        "Z5": {
+          "number": 2,
+          "name": "Siano",
+          "role": "Schiacciatore"
+        },
+        "Z6": {
+          "number": 15,
+          "name": "Sgamuffa",
+          "role": "Libero"
+        },
+        "Z1": {
+          "number": 4,
+          "name": "Necardo",
+          "role": "Palleggiatore"
+        }
+      },
+      "timestamp": "2026-11-08T14:43:43"
+    },
+    {
+      "before": [
+        0,
+        0
+      ],
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 11,
+        "name": "Bonifacio",
+        "role": "Libero"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "timestamp": "2026-11-08T14:43:52"
+    },
+    {
+      "set": 1,
+      "kind": "rotation",
+      "before_court": {
+        "Z6": {
+          "number": 13,
+          "name": "Minniti",
+          "role": "Libero"
+        },
+        "Z1": {
+          "number": 11,
+          "name": "Bonifacio",
+          "role": "Libero"
+        },
+        "Z2": {
+          "number": 4,
+          "name": "Necardo",
+          "role": "Palleggiatore"
+        },
+        "Z3": {
+          "number": 2,
+          "name": "Siano",
+          "role": "Schiacciatore"
+        },
+        "Z5": {
+          "number": 10,
+          "name": "Casazza",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 8,
+          "name": "Carioti",
+          "role": "Centrale"
+        }
+      }
+    },
+    {
+      "set": 1,
+      "kind": "rotation",
+      "before_court": {
+        "Z1": {
+          "number": 13,
+          "name": "Minniti",
+          "role": "Libero"
+        },
+        "Z2": {
+          "number": 11,
+          "name": "Bonifacio",
+          "role": "Libero"
+        },
+        "Z3": {
+          "number": 4,
+          "name": "Necardo",
+          "role": "Palleggiatore"
+        },
+        "Z4": {
+          "number": 2,
+          "name": "Siano",
+          "role": "Schiacciatore"
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Carioti",
+          "role": "Centrale"
+        },
+        "Z6": {
+          "number": 10,
+          "name": "Casazza",
+          "role": "Centrale"
+        }
+      }
+    },
+    {
+      "before": [
+        0,
+        1
+      ],
+      "set": 1,
+      "kind": "opponent",
+      "label": "Errore avversari",
+      "timestamp": "2026-11-08T14:44:37"
+    },
+    {
+      "before": [
+        1,
+        1
+      ],
+      "set": 1,
+      "kind": "opponent",
+      "label": "Punto avversari",
+      "timestamp": "2026-11-08T14:44:39"
+    },
+    {
+      "before": [
+        1,
+        2
+      ],
+      "set": 1,
+      "kind": "opponent",
+      "label": "Errore avversari",
+      "timestamp": "2026-11-08T14:44:40"
+    },
+    {
+      "set": 1,
+      "kind": "substitution",
+      "zone": "Z2",
+      "in": {
+        "number": 16,
+        "name": "Trovato",
+        "role": "Libero"
+      },
+      "out": {
+        "number": 13,
+        "name": "Minniti",
+        "role": "Libero"
+      },
+      "before_court": {
+        "Z1": {
+          "number": 10,
+          "name": "Casazza",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 13,
+          "name": "Minniti",
+          "role": "Libero"
+        },
+        "Z3": {
+          "number": 11,
+          "name": "Bonifacio",
+          "role": "Libero"
+        },
+        "Z4": {
+          "number": 4,
+          "name": "Necardo",
+          "role": "Palleggiatore"
+        },
+        "Z5": {
+          "number": 2,
+          "name": "Siano",
+          "role": "Schiacciatore"
+        },
+        "Z6": {
+          "number": 8,
+          "name": "Carioti",
+          "role": "Centrale"
+        }
+      },
+      "before_bench": [
+        {
+          "number": 7,
+          "name": "Maffezzoni",
+          "role": "Schiacciatore"
+        },
+        {
+          "number": 12,
+          "name": "Agoglia",
+          "role": "Opposto"
+        },
+        {
+          "number": 15,
+          "name": "Sgamuffa",
+          "role": "Libero"
+        },
+        {
+          "number": 14,
+          "name": "Feliziani",
+          "role": "Libero"
+        },
+        {
+          "number": 16,
+          "name": "Trovato",
+          "role": "Libero"
+        },
+        {
+          "number": 17,
+          "name": "Bona",
+          "role": "Libero"
+        },
+        {
+          "number": 18,
+          "name": "Angelucci",
+          "role": "Libero"
+        },
+        {
+          "number": 19,
+          "name": "Gallo",
+          "role": "Libero"
+        }
+      ]
+    },
+    {
+      "before": [
+        2,
+        2
+      ],
+      "set": 1,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 16,
+        "name": "Trovato",
+        "role": "Libero"
+      },
+      "mode": "full",
+      "skill": "Set",
+      "evaluation": "-",
+      "timestamp": "2026-11-08T14:45:10"
+    },
+    {
+      "before": [
+        2,
+        2
+      ],
+      "set": 1,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 16,
+        "name": "Trovato",
+        "role": "Libero"
+      },
+      "mode": "full",
+      "skill": "Set",
+      "evaluation": "!",
+      "timestamp": "2026-11-08T14:45:11"
+    }
+  ]
+}

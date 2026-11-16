@@ -1,0 +1,289 @@
+{
+  "file_format": "volley-scout-ovs",
+  "file_format_version": "1.0",
+  "generator": {
+    "name": "Volley Scout",
+    "version": "1.1",
+    "created_at": "2026-11-14T17:03:49"
+  },
+  "match": {
+    "home_team": "Coach Cico",
+    "visiting_team": "Avversari",
+    "current_set": 1,
+    "current_score": {
+      "home": 0,
+      "visiting": 0
+    },
+    "set_scores": []
+  },
+  "roster": [
+    {
+      "number": 3,
+      "name": "Maffezzoni",
+      "role": "Giocatore"
+    },
+    {
+      "number": 12,
+      "name": "Gallo",
+      "role": "Giocatore"
+    },
+    {
+      "number": 21,
+      "name": "Casazza",
+      "role": "Giocatore"
+    },
+    {
+      "number": 13,
+      "name": "Carioti",
+      "role": "Giocatore"
+    },
+    {
+      "number": 23,
+      "name": "Feliziani",
+      "role": "Giocatore",
+      "notes": [
+        {
+          "text": "test",
+          "set": 1,
+          "timestamp": "2026-11-14T17:00"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Bona",
+      "role": "Giocatore",
+      "notes": [
+        {
+          "text": "nota",
+          "set": 1,
+          "timestamp": "2026-11-14T17:03"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Trovato",
+      "role": "Giocatore"
+    },
+    {
+      "number": 22,
+      "name": "Bonifacio",
+      "role": "Libero"
+    },
+    {
+      "number": 44,
+      "name": "Sgamuffa",
+      "role": "Giocatore"
+    },
+    {
+      "number": 5,
+      "name": "Agoglia",
+      "role": "Giocatore"
+    },
+    {
+      "number": 24,
+      "name": "Minniti",
+      "role": "Libero"
+    },
+    {
+      "number": 11,
+      "name": "Vallania",
+      "role": "Giocatore"
+    },
+    {
+      "number": 100,
+      "name": "Trombone1",
+      "role": "Giocatore"
+    },
+    {
+      "number": 101,
+      "name": "Trombone2",
+      "role": "Giocatore"
+    }
+  ],
+  "starting_lineup": {
+    "Z4": 3,
+    "Z3": 12,
+    "Z2": 21,
+    "Z5": 13,
+    "Z6": 23,
+    "Z1": 6
+  },
+  "current_state": {
+    "court": {
+      "Z4": {
+        "number": 3,
+        "name": "Maffezzoni",
+        "role": "Giocatore"
+      },
+      "Z2": {
+        "number": 21,
+        "name": "Casazza",
+        "role": "Giocatore"
+      },
+      "Z5": {
+        "number": 13,
+        "name": "Carioti",
+        "role": "Giocatore"
+      },
+      "Z1": {
+        "number": 6,
+        "name": "Bona",
+        "role": "Giocatore",
+        "notes": [
+          {
+            "text": "nota",
+            "set": 1,
+            "timestamp": "2026-11-14T17:03"
+          }
+        ]
+      },
+      "Z3": {
+        "number": 12,
+        "name": "Gallo",
+        "role": "Giocatore"
+      },
+      "Z6": {
+        "number": 23,
+        "name": "Feliziani",
+        "role": "Giocatore",
+        "notes": [
+          {
+            "text": "test",
+            "set": 1,
+            "timestamp": "2026-11-14T17:00"
+          }
+        ]
+      }
+    },
+    "bench": [
+      {
+        "number": 2,
+        "name": "Trovato",
+        "role": "Giocatore"
+      },
+      {
+        "number": 22,
+        "name": "Bonifacio",
+        "role": "Libero"
+      },
+      {
+        "number": 44,
+        "name": "Sgamuffa",
+        "role": "Giocatore"
+      },
+      {
+        "number": 5,
+        "name": "Agoglia",
+        "role": "Giocatore"
+      },
+      {
+        "number": 24,
+        "name": "Minniti",
+        "role": "Libero"
+      },
+      {
+        "number": 11,
+        "name": "Vallania",
+        "role": "Giocatore"
+      },
+      {
+        "number": 100,
+        "name": "Trombone1",
+        "role": "Giocatore"
+      },
+      {
+        "number": 101,
+        "name": "Trombone2",
+        "role": "Giocatore"
+      }
+    ]
+  },
+  "plays": [
+    {
+      "set": 1,
+      "kind": "set_lineup",
+      "serving": "away",
+      "lineup": {
+        "Z1": {
+          "number": 6,
+          "name": "Bona",
+          "role": "Giocatore"
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza",
+          "role": "Giocatore"
+        },
+        "Z3": {
+          "number": 12,
+          "name": "Gallo",
+          "role": "Giocatore"
+        },
+        "Z4": {
+          "number": 3,
+          "name": "Maffezzoni",
+          "role": "Giocatore"
+        },
+        "Z5": {
+          "number": 13,
+          "name": "Carioti",
+          "role": "Giocatore"
+        },
+        "Z6": {
+          "number": 23,
+          "name": "Feliziani",
+          "role": "Giocatore",
+          "notes": [
+            {
+              "text": "test",
+              "set": 1,
+              "timestamp": "2026-11-14T17:00"
+            }
+          ]
+        }
+      },
+      "before_court": {
+        "Z4": {
+          "number": 3,
+          "name": "Maffezzoni",
+          "role": "Giocatore"
+        },
+        "Z3": {
+          "number": 12,
+          "name": "Gallo",
+          "role": "Giocatore"
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza",
+          "role": "Giocatore"
+        },
+        "Z5": {
+          "number": 13,
+          "name": "Carioti",
+          "role": "Giocatore"
+        },
+        "Z6": {
+          "number": 23,
+          "name": "Feliziani",
+          "role": "Giocatore",
+          "notes": [
+            {
+              "text": "test",
+              "set": 1,
+              "timestamp": "2026-11-14T17:00"
+            }
+          ]
+        },
+        "Z1": {
+          "number": 6,
+          "name": "Bona",
+          "role": "Giocatore"
+        }
+      },
+      "timestamp": "2026-11-14T17:03:19"
+    }
+  ]
+}

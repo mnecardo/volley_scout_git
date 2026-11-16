@@ -1,0 +1,139 @@
+{
+  "set": 1,
+  "home": 0,
+  "away": 0,
+  "events": [
+    {
+      "set": 1,
+      "kind": "set_lineup",
+      "serving": "home",
+      "lineup": {
+        "Z1": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore"
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": "Banda"
+        },
+        "Z3": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "Banda"
+        },
+        "Z6": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        }
+      },
+      "before_court": {
+        "Z4": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        "Z3": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore"
+        },
+        "Z2": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "Banda"
+        },
+        "Z5": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z6": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z1": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        }
+      },
+      "timestamp": "2026-11-14T14:56:49"
+    }
+  ],
+  "set_scores": [],
+  "court": {
+    "Z6": {
+      "number": 28,
+      "name": "Selmani Matteo",
+      "role": "Centrale"
+    },
+    "Z1": {
+      "number": 4,
+      "name": "Cazzorla Matteo",
+      "role": "Palleggiatore"
+    },
+    "Z3": {
+      "number": 10,
+      "name": "Sota Angelo",
+      "role": "Centrale"
+    },
+    "Z5": {
+      "number": 8,
+      "name": "Giordano Samuele",
+      "role": "Banda"
+    },
+    "Z4": {
+      "number": 14,
+      "name": "Raimondo Alessandro",
+      "role": "Opposto"
+    },
+    "Z2": {
+      "number": 21,
+      "name": "Casazza Tommaso",
+      "role": "Banda"
+    }
+  },
+  "bench": [
+    {
+      "number": 2,
+      "name": "Florio Federico",
+      "role": "Centrale"
+    },
+    {
+      "number": 3,
+      "name": "Necardo Fabio",
+      "role": "Palleggiatore"
+    },
+    {
+      "number": 20,
+      "name": "Miceli Jacopo",
+      "role": "Opposto"
+    },
+    {
+      "number": 26,
+      "name": "Amodio Alessandro",
+      "role": "Opposto"
+    },
+    {
+      "number": 84,
+      "name": "Gasparini Mattia",
+      "role": "Libero"
+    }
+  ],
+  "lineup_required": false,
+  "serving": "home"
+}

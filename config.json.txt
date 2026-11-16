@@ -1,0 +1,6 @@
+{
+  "active_team": "u17m",
+  "plugins": [
+    "scouting"
+  ]
+}

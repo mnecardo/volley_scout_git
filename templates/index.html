@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="it">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Volley Scout</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        /* Ottimizzazione margini e spazi per visione immediata senza scroll */
+        .container {
+            max-width: 99% !important;
+            padding: 4px 6px !important;
+        }
+        header {
+            padding: 8px 12px !important;
+            margin-bottom: 8px !important;
+        }
+        .scout-main-grid {
+            display: grid;
+            grid-template-columns: 2.2fr 1fr;
+            gap: 8px;
+            align-items: start;
+        }
+        .bench-column .bench {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .bench-column .bench button {
+            width: 100%;
+            text-align: left;
+            padding: 8px 10px;
+        }
+        @media(max-width: 850px) {
+            .scout-main-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<main class="container">
+    
+    <!-- HEADER COMPATTO (Parte alta ridotta) -->
+    <header>
+        <div class="topbar" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+            <h1 style="margin: 0; font-size: 1.25rem;">Volley Scout <span style="font-weight: normal; font-size: 1rem; opacity: 0.8;">| {{ team.team_name }}</span></h1>
+            
+            <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                <!-- Selettore Modalità Scout integrato in alto -->
+                <div class="mode-panel" style="margin: 0; padding: 2px; background: transparent; box-shadow: none;">
+                    <div style="display: flex; gap: 4px;">
+                        <button type="button" data-mode="simple" style="padding: 5px 10px; font-size: 0.75rem;">SEMPLICE</button>
+                        <button type="button" data-mode="full" style="padding: 5px 10px; font-size: 0.75rem;">COMPLETA</button>
+                    </div>
+                </div>
+                <button id="themeToggle" class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="Cambia tema" style="padding: 5px 10px; font-size: 0.75rem;">🌙 Tema</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- GRIGLIA PRINCIPALE: Campo a sinistra, Panchina a destra -->
+    <div class="scout-main-grid">
+        
+        <!-- Colonna Sinistra: Campo, Rete con Punteggio e Azioni -->
+        <div class="court-column">
+            
+            <!-- Nota rapida ridotta -->
+            <div class="event-note-wrapper" style="margin-bottom: 6px;">
+                <input type="text" id="eventNoteInput" placeholder="Nota opzionale per la prossima azione..." style="width: 100%; padding: 6px 10px; border-radius: 6px; border: 1px solid #cbd5e1; font-size: 0.85rem;">
+            </div>
+
+            <section class="court-wrap" style="margin-bottom: 8px;">
+                <!-- BARRA RETE: Punteggio, Battuta, Bottoni Avversari e Comandi Rapidi -->
+                <div class="net" style="display: flex; justify-content: space-between; align-items: center; padding: 6px 10px; flex-wrap: wrap; gap: 6px;">
+                    
+                    <!-- Sinistra: Punteggio Live + Bottoni Avversari -->
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <div style="background: rgba(0,0,0,0.25); padding: 3px 8px; border-radius: 6px; font-size: 0.85rem; display: flex; align-items: center; gap: 4px;">
+                            <span>NOI:</span><strong id="home" style="color: #4ade80;">0</strong>
+                            <span>-</span>
+                            <strong id="away" style="color: #f87171;">0</strong><span>AVV</span>
+                            <small id="set" style="margin-left: 4px; padding: 1px 4px; background: rgba(255,255,255,0.2); border-radius: 4px;">SET 1</small>
+                            <span id="setScores" style="font-size: 0.7rem; margin-left: 2px;"></span>
+                        </div>
+                        <div style="display: flex; gap: 3px;">
+                            <button type="button" onclick="opponent('point')" class="danger" style="padding: 4px 7px; font-size: 0.7rem;">+ Pt Avv</button>
+                            <button type="button" onclick="opponent('error')" class="point" style="padding: 4px 7px; font-size: 0.7rem;">Err.Avv</button>
+                        </div>
+                    </div>
+
+                    <!-- Centro: Chi batte (Serving Badge) -->
+                    <div id="servingBadge" class="serving-badge" style="margin: 0; padding: 3px 8px; font-size: 0.7rem;"></div>
+
+                    <!-- Destra: Comandi Rapidi Partita -->
+                    <div style="display: flex; gap: 3px; flex-wrap: wrap;">
+                        <button type="button" onclick="rotate()" style="padding: 4px 7px; font-size: 0.7rem;">↻ Ruota</button>
+                        <button type="button" onclick="undo()" style="padding: 4px 7px; font-size: 0.7rem;">↶ Annulla</button>
+                        <button type="button" onclick="closeSet()" style="padding: 4px 7px; font-size: 0.7rem; background: #0369a1; color: #fff;">🏁 Chiudi Set</button>
+						<button type="button" class="danger" onclick="closeMatch()">🏁 Chiudi Partita</button>
+                    </div>
+                </div>
+
+                <!-- CAMPO 6 ZONE -->
+                <div class="court">
+                    <button class="zone" data-zone="Z4"></button>
+                    <button class="zone" data-zone="Z3"></button>
+                    <button class="zone" data-zone="Z2"></button>
+                    <button class="zone" data-zone="Z5"></button>
+                    <button class="zone" data-zone="Z6"></button>
+                    <button class="zone" data-zone="Z1"></button>
+                </div>
+            </section>
+
+            <!-- AZIONI GIOCATORE SELEZIONATO -->
+            <section style="margin-bottom: 8px; padding: 10px;">
+                <h2 id="selected" style="margin: 0 0 6px 0; font-size: 1rem;">Giocatore</h2>
+                <div id="actions" class="actions"></div>
+            </section>
+
+            <div id="status" class="status" style="margin-bottom: 0; padding: 8px 12px; font-size: 0.85rem;">Seleziona una zona in campo</div>
+        </div>
+
+        <!-- Colonna Destra: Panchina e Sostituzioni sempre visibili -->
+        <div class="bench-column">
+            <section style="margin-bottom: 0; padding: 10px;">
+                <h2 style="margin: 0 0 4px 0; font-size: 1rem;">Panchina</h2>
+                <p style="font-size: 0.75rem; margin: 0 0 8px 0; opacity: 0.8;">Tocca zona in campo, poi panchina.</p>
+                <div id="bench" class="bench"></div>
+            </section>
+        </div>
+
+    </div>
+
+    <!-- Pannelli Modali Nascosti -->
+    <section id="newMatchPanel" class="new-match-panel hidden">
+        <h2>Nuova partita</h2>
+        <p>Imposta la nuova rosa. Dopo il salvataggio passerai alla formazione iniziale del SET 1.</p>
+        <label class="team-name-field">
+            Nome squadra
+            <input id="newTeamName" type="text" placeholder="Mia Squadra">
+        </label>
+        <div class="roster-editor-head">
+            <h3>Roster</h3>
+            <button type="button" onclick="addRosterRow()">+ Giocatore</button>
+        </div>
+        <div id="newRosterRows" class="new-roster-rows"></div>
+        <div class="lineup-actions">
+            <button type="button" onclick="cancelNewMatch()">Annulla</button>
+            <button type="button" class="point" onclick="createNewMatch()">Crea partita</button>
+        </div>
+    </section>
+
+    <section id="lineupPanel" class="lineup-panel hidden">
+        <div class="lineup-head">
+            <h2 id="lineupTitle">Formazione iniziale</h2>
+            <p>Trascina i giocatori dalla rosa nelle 6 posizioni.</p>
+        </div>
+        <div class="lineup-editor">
+            <div>
+                <div class="lineup-net">RETE</div>
+                <div class="lineup-court">
+                    <div class="lineup-zone" data-drop-zone="Z4"><b>Z4</b><div class="lineup-slot"></div></div>
+                    <div class="lineup-zone" data-drop-zone="Z3"><b>Z3</b><div class="lineup-slot"></div></div>
+                    <div class="lineup-zone" data-drop-zone="Z2"><b>Z2</b><div class="lineup-slot"></div></div>
+                    <div class="lineup-zone" data-drop-zone="Z5"><b>Z5</b><div class="lineup-slot"></div></div>
+                    <div class="lineup-zone" data-drop-zone="Z6"><b>Z6</b><div class="lineup-slot"></div></div>
+                    <div class="lineup-zone" data-drop-zone="Z1"><b>Z1</b><div class="lineup-slot"></div></div>
+                </div>
+            </div>
+            <div>
+                <h3>Rosa</h3>
+                <div id="lineupRoster" class="lineup-roster"></div>
+            </div>
+        </div>
+        <div class="serve-selector">
+            <strong>Chi batte per primo?</strong>
+            <button type="button" data-serving="home" onclick="selectInitialServing('home')">🏐 NOI</button>
+            <button type="button" data-serving="away" onclick="selectInitialServing('away')">🏐 AVVERSARI</button>
+        </div>
+        <div class="lineup-actions" style="gap: 8px; flex-wrap: wrap;">
+            <button type="button" onclick="rotateLineup('left')">↺ Ruota sinistra</button>
+            <button type="button" onclick="rotateLineup('right')">↻ Ruota destra</button>
+            <button type="button" onclick="clearLineup()">Svuota</button>
+            <button type="button" class="point" onclick="confirmLineup()">Conferma</button>
+        </div>
+    </section>
+
+    <!-- Toolbar Inferiore (Solo Salvataggi e Nuova Partita) -->
+    <footer class="toolbar" style="margin-top: 10px; padding: 10px 14px;">
+        <button type="button" onclick="document.querySelector('#importFile').click()">📂 Carica OVS / Riprendi</button>
+			<input type="file" id="importFile" accept=".json,.ovs.json" style="display:none" onchange="loadGameFile(event)">
+		<button onclick="saveGame()">Salva JSON</button>
+        <button onclick="saveOvs()">Salva OVS</button>
+		
+        <a class="button" href="/report">Report / Stampa</a>
+        <button class="danger" onclick="openNewMatchPanel()">Nuova partita</button>
+    </footer>
+
+</main>
+<script src="{{ url_for('static', filename='theme.js') }}"></script>
+<script src="{{ url_for('static', filename='scout.js') }}"></script>
+</body>
+</html>

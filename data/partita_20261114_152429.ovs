@@ -1,0 +1,2320 @@
+{
+  "file_format": "volley-scout-ovs",
+  "file_format_version": "1.0",
+  "generator": {
+    "name": "Volley Scout",
+    "version": "1.1",
+    "created_at": "2026-11-14T15:24:29"
+  },
+  "match": {
+    "home_team": "U17M",
+    "visiting_team": "Avversari",
+    "current_set": 2,
+    "current_score": {
+      "home": 30,
+      "visiting": 28
+    },
+    "set_scores": [
+      [
+        25,
+        4
+      ]
+    ]
+  },
+  "roster": [
+    {
+      "number": 2,
+      "name": "Florio Federico",
+      "role": "Centrale"
+    },
+    {
+      "number": 3,
+      "name": "Necardo Fabio",
+      "role": "Palleggiatore"
+    },
+    {
+      "number": 4,
+      "name": "Cazzorla Matteo",
+      "role": "Palleggiatore"
+    },
+    {
+      "number": 8,
+      "name": "Giordano Samuele",
+      "role": "Banda"
+    },
+    {
+      "number": 10,
+      "name": "Sota Angelo",
+      "role": "Centrale"
+    },
+    {
+      "number": 14,
+      "name": "Raimondo Alessandro",
+      "role": "Opposto"
+    },
+    {
+      "number": 20,
+      "name": "Miceli Jacopo",
+      "role": "Opposto"
+    },
+    {
+      "number": 21,
+      "name": "Casazza Tommaso",
+      "role": "Banda"
+    },
+    {
+      "number": 26,
+      "name": "Amodio Alessandro",
+      "role": "Opposto"
+    },
+    {
+      "number": 28,
+      "name": "Selmani Matteo",
+      "role": "Centrale"
+    },
+    {
+      "number": 84,
+      "name": "Gasparini Mattia",
+      "role": "Libero"
+    }
+  ],
+  "starting_lineup": {
+    "Z4": 3,
+    "Z3": 4,
+    "Z2": 8,
+    "Z5": 10,
+    "Z6": 28,
+    "Z1": 14
+  },
+  "current_state": {
+    "court": {
+      "Z1": {
+        "number": 84,
+        "name": "Gasparini Mattia",
+        "role": "Libero"
+      },
+      "Z2": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "Z3": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": "Banda"
+      },
+      "Z4": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "Z5": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "Z6": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "Banda"
+      }
+    },
+    "bench": [
+      {
+        "number": 2,
+        "name": "Florio Federico",
+        "role": "Centrale"
+      },
+      {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto"
+      },
+      {
+        "number": 20,
+        "name": "Miceli Jacopo",
+        "role": "Opposto"
+      },
+      {
+        "number": 26,
+        "name": "Amodio Alessandro",
+        "role": "Opposto"
+      },
+      {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      }
+    ]
+  },
+  "plays": [
+    {
+      "set": 1,
+      "kind": "set_lineup",
+      "serving": "home",
+      "lineup": {
+        "Z1": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore"
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": "Banda"
+        },
+        "Z3": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "Banda"
+        },
+        "Z6": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        }
+      },
+      "before_court": {
+        "Z4": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        "Z3": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore"
+        },
+        "Z2": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "Banda"
+        },
+        "Z5": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z6": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z1": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        }
+      },
+      "timestamp": "2026-11-14T14:56:49"
+    },
+    {
+      "before": [
+        0,
+        0
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:01:06"
+    },
+    {
+      "set": 1,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        1,
+        0
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "home",
+      "timestamp": "2026-11-14T15:02:25"
+    },
+    {
+      "before": [
+        2,
+        0
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:05:37"
+    },
+    {
+      "set": 1,
+      "kind": "substitution",
+      "zone": "Z6",
+      "in": {
+        "number": 84,
+        "name": "Gasparini Mattia",
+        "role": "Libero"
+      },
+      "out": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "before_court": {
+        "Z6": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z1": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore"
+        },
+        "Z3": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "Banda"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": "Banda"
+        }
+      },
+      "before_bench": [
+        {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        },
+        {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        },
+        {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        }
+      ]
+    },
+    {
+      "set": 1,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        2,
+        1
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z6": {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        },
+        "Z1": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore"
+        },
+        "Z3": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "Banda"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": "Banda"
+        }
+      },
+      "rotated": true,
+      "serving_after": "home",
+      "timestamp": "2026-11-14T15:06:44"
+    },
+    {
+      "before": [
+        3,
+        1
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:07:03"
+    },
+    {
+      "before": [
+        4,
+        1
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:07:04"
+    },
+    {
+      "before": [
+        5,
+        1
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:12:15"
+    },
+    {
+      "before": [
+        6,
+        1
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:12:20"
+    },
+    {
+      "before": [
+        6,
+        2
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": "Banda"
+        },
+        "Z2": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z3": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z4": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "Banda"
+        },
+        "Z5": {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        },
+        "Z6": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore"
+        }
+      },
+      "set": 1,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-14T15:12:26"
+    },
+    {
+      "before": [
+        7,
+        2
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:12:33"
+    },
+    {
+      "before": [
+        8,
+        2
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:12:34"
+    },
+    {
+      "before": [
+        9,
+        2
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:12:34"
+    },
+    {
+      "before": [
+        10,
+        2
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:12:34"
+    },
+    {
+      "before": [
+        11,
+        2
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:12:34"
+    },
+    {
+      "before": [
+        12,
+        2
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:12:36"
+    },
+    {
+      "before": [
+        12,
+        3
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z3": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "Banda"
+        },
+        "Z4": {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        },
+        "Z5": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore"
+        },
+        "Z6": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": "Banda"
+        }
+      },
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-14T15:12:48"
+    },
+    {
+      "before": [
+        13,
+        3
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto"
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:13:26"
+    },
+    {
+      "set": 1,
+      "kind": "substitution",
+      "zone": "Z1",
+      "in": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "out": {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto"
+      },
+      "before_court": {
+        "Z1": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z2": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "Banda"
+        },
+        "Z3": {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        },
+        "Z4": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore"
+        },
+        "Z5": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": "Banda"
+        },
+        "Z6": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        }
+      },
+      "before_bench": [
+        {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        },
+        {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        },
+        {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        }
+      ]
+    },
+    {
+      "before": [
+        14,
+        3
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:13:56"
+    },
+    {
+      "before": [
+        15,
+        3
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:13:58"
+    },
+    {
+      "before": [
+        16,
+        3
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:13:58"
+    },
+    {
+      "before": [
+        17,
+        3
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:13:58"
+    },
+    {
+      "before": [
+        18,
+        3
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:13:58"
+    },
+    {
+      "before": [
+        19,
+        3
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:14:03"
+    },
+    {
+      "before": [
+        19,
+        4
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        "Z2": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "Banda"
+        },
+        "Z3": {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        },
+        "Z4": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore"
+        },
+        "Z5": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": "Banda"
+        },
+        "Z6": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        }
+      },
+      "set": 1,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 84,
+        "name": "Gasparini Mattia",
+        "role": "Libero"
+      },
+      "mode": "simple",
+      "skill": "Block",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-14T15:14:07"
+    },
+    {
+      "before": [
+        20,
+        4
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:15:03"
+    },
+    {
+      "before": [
+        21,
+        4
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:15:04"
+    },
+    {
+      "before": [
+        22,
+        4
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:15:05"
+    },
+    {
+      "before": [
+        23,
+        4
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:15:05"
+    },
+    {
+      "before": [
+        24,
+        4
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:15:08"
+    },
+    {
+      "set": 2,
+      "kind": "set_lineup",
+      "serving": "away",
+      "lineup": {
+        "Z1": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "Banda"
+        },
+        "Z2": {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        },
+        "Z3": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore"
+        },
+        "Z4": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": "Banda"
+        },
+        "Z5": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z6": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        }
+      },
+      "before_court": {
+        "Z1": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "Banda"
+        },
+        "Z2": {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        },
+        "Z3": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore"
+        },
+        "Z4": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": "Banda"
+        },
+        "Z5": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z6": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        }
+      },
+      "timestamp": "2026-11-14T15:22:24"
+    },
+    {
+      "before": [
+        0,
+        0
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:22:32"
+    },
+    {
+      "before": [
+        0,
+        1
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:22:33"
+    },
+    {
+      "before": [
+        0,
+        2
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:22:33"
+    },
+    {
+      "before": [
+        0,
+        3
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:22:33"
+    },
+    {
+      "before": [
+        0,
+        4
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:22:34"
+    },
+    {
+      "before": [
+        0,
+        5
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:22:34"
+    },
+    {
+      "before": [
+        0,
+        6
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:22:34"
+    },
+    {
+      "before": [
+        0,
+        7
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:22:34"
+    },
+    {
+      "before": [
+        0,
+        8
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:22:34"
+    },
+    {
+      "before": [
+        0,
+        9
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:22:34"
+    },
+    {
+      "before": [
+        0,
+        10
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:22:34"
+    },
+    {
+      "before": [
+        0,
+        11
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:22:34"
+    },
+    {
+      "before": [
+        0,
+        12
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z6": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        "Z1": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "Banda"
+        },
+        "Z3": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore"
+        },
+        "Z5": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": "Banda"
+        },
+        "Z2": {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        }
+      },
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 84,
+        "name": "Gasparini Mattia",
+        "role": "Libero"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-14T15:23:05"
+    },
+    {
+      "before": [
+        1,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:05"
+    },
+    {
+      "before": [
+        2,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:06"
+    },
+    {
+      "before": [
+        3,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:06"
+    },
+    {
+      "before": [
+        4,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:06"
+    },
+    {
+      "before": [
+        5,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:06"
+    },
+    {
+      "before": [
+        6,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:06"
+    },
+    {
+      "before": [
+        7,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:06"
+    },
+    {
+      "before": [
+        8,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:06"
+    },
+    {
+      "before": [
+        9,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:07"
+    },
+    {
+      "before": [
+        10,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:07"
+    },
+    {
+      "before": [
+        11,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:07"
+    },
+    {
+      "before": [
+        12,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:07"
+    },
+    {
+      "before": [
+        13,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:07"
+    },
+    {
+      "before": [
+        14,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:07"
+    },
+    {
+      "before": [
+        15,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:07"
+    },
+    {
+      "before": [
+        16,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:07"
+    },
+    {
+      "before": [
+        17,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:08"
+    },
+    {
+      "before": [
+        18,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:08"
+    },
+    {
+      "before": [
+        19,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:12"
+    },
+    {
+      "before": [
+        20,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:12"
+    },
+    {
+      "before": [
+        21,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:12"
+    },
+    {
+      "before": [
+        22,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:13"
+    },
+    {
+      "before": [
+        23,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:13"
+    },
+    {
+      "before": [
+        24,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:13"
+    },
+    {
+      "before": [
+        25,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:13"
+    },
+    {
+      "before": [
+        26,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:13"
+    },
+    {
+      "before": [
+        27,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:13"
+    },
+    {
+      "before": [
+        28,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:13"
+    },
+    {
+      "before": [
+        29,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:13"
+    },
+    {
+      "before": [
+        30,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z6",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "Banda"
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-14T15:23:17"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        30,
+        13
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-14T15:23:36"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        30,
+        14
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-14T15:23:37"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        30,
+        15
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-14T15:23:37"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        30,
+        16
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-14T15:23:38"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        30,
+        17
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-14T15:23:38"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        30,
+        18
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-14T15:23:39"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        30,
+        19
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-14T15:23:39"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        30,
+        20
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-14T15:23:40"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        30,
+        21
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-14T15:23:40"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        30,
+        22
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-14T15:23:41"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        30,
+        23
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-14T15:23:41"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        30,
+        24
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-14T15:23:42"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        30,
+        25
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-14T15:23:42"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        30,
+        26
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-14T15:23:43"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        30,
+        27
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-14T15:23:44"
+    }
+  ]
+}

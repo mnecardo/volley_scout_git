@@ -1,0 +1,68 @@
+{
+  "team_name": "Mia Squadra",
+  "players": [
+    {
+      "number": 2,
+      "name": "Florio Federico",
+      "role": "Centrale"
+    },
+    {
+      "number": 3,
+      "name": "Necardo Fabio",
+      "role": "Palleggiatore"
+    },
+    {
+      "number": 4,
+      "name": "Cazzorla Matteo",
+      "role": "Palleggiatore"
+    },
+    {
+      "number": 8,
+      "name": "Giordano Samuele",
+      "role": ""
+    },
+    {
+      "number": 10,
+      "name": "Sota Angelo",
+      "role": "Centrale"
+    },
+    {
+      "number": 14,
+      "name": "Raimondo Alessandro",
+      "role": "Opposto"
+    },
+    {
+      "number": 20,
+      "name": "Miceli Jacopo",
+      "role": "Opposto"
+    },
+    {
+      "number": 21,
+      "name": "Casazza Tommaso",
+      "role": ""
+    },
+    {
+      "number": 26,
+      "name": "Amodio Alessandro",
+      "role": "Opposto"
+    },
+    {
+      "number": 28,
+      "name": "Selmani Matteo",
+      "role": "Centrale"
+    },
+    {
+      "number": 84,
+      "name": "Gasparini Mattia",
+      "role": "Libero"
+    }
+  ],
+  "starting_lineup": {
+    "Z4": 2,
+    "Z3": 3,
+    "Z2": 4,
+    "Z5": 8,
+    "Z6": 10,
+    "Z1": 14
+  }
+}

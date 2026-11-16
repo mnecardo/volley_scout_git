@@ -1,0 +1,123 @@
+{
+  "team_name": "Coach Cico",
+  "players": [
+    {
+      "number": 3,
+      "name": "Maffezzoni",
+      "role": "Giocatore",
+      "notes": [
+        {
+          "text": "tome vercelli",
+          "set": 4,
+          "timestamp": "2026-11-14T20:11"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "name": "Gallo",
+      "role": "Giocatore",
+      "notes": [
+        {
+          "text": "time",
+          "set": 2,
+          "timestamp": "2026-11-14T19:57"
+        },
+        {
+          "text": "nota",
+          "set": 5,
+          "timestamp": "2026-11-14T20:48"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "name": "Casazza",
+      "role": "Giocatore",
+      "notes": [
+        {
+          "text": "test",
+          "set": 2,
+          "timestamp": "2026-11-14T19:51"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "name": "Carioti",
+      "role": "Giocatore"
+    },
+    {
+      "number": 23,
+      "name": "Feliziani",
+      "role": "Giocatore",
+      "notes": [
+        {
+          "text": "test",
+          "set": 1,
+          "timestamp": "2026-11-14T17:00"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Bona",
+      "role": "Giocatore",
+      "notes": [
+        {
+          "text": "nota",
+          "set": 1,
+          "timestamp": "2026-11-14T17:03"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Trovato",
+      "role": "Giocatore"
+    },
+    {
+      "number": 22,
+      "name": "Bonifacio",
+      "role": "Libero"
+    },
+    {
+      "number": 44,
+      "name": "Sgamuffa",
+      "role": "Giocatore"
+    },
+    {
+      "number": 5,
+      "name": "Agoglia",
+      "role": "Giocatore"
+    },
+    {
+      "number": 24,
+      "name": "Minniti",
+      "role": "Libero"
+    },
+    {
+      "number": 11,
+      "name": "Vallania",
+      "role": "Giocatore"
+    },
+    {
+      "number": 100,
+      "name": "Trombone1",
+      "role": "Giocatore"
+    },
+    {
+      "number": 101,
+      "name": "Trombone2",
+      "role": "Giocatore"
+    }
+  ],
+  "starting_lineup": {
+    "Z4": 3,
+    "Z3": 12,
+    "Z2": 21,
+    "Z5": 13,
+    "Z6": 23,
+    "Z1": 6
+  }
+}
