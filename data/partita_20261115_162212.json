@@ -1,0 +1,7369 @@
+{
+  "set": 4,
+  "home": 0,
+  "away": 0,
+  "events": [
+    {
+      "set": 1,
+      "kind": "set_lineup",
+      "serving": "away",
+      "lineup": {
+        "Z1": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore"
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z3": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": ""
+        },
+        "Z6": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        }
+      },
+      "before_court": {
+        "Z4": {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        "Z3": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        "Z2": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore"
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": ""
+        },
+        "Z6": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z1": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        }
+      },
+      "timestamp": "2026-11-15T14:46:22"
+    },
+    {
+      "set": 1,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        0,
+        0
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T15:00:00"
+    },
+    {
+      "before": [
+        0,
+        1
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": ""
+        },
+        "Z1": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z3": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        }
+      },
+      "set": 1,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:00:19"
+    },
+    {
+      "before": [
+        1,
+        1
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:00:38"
+    },
+    {
+      "before": [
+        1,
+        2
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z2": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z3": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z4": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z6": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        }
+      },
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:01:05"
+    },
+    {
+      "before": [
+        2,
+        2
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:01:30"
+    },
+    {
+      "before": [
+        3,
+        2
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:01:47"
+    },
+    {
+      "before": [
+        3,
+        3
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z3": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        }
+      },
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:02:18"
+    },
+    {
+      "before": [
+        4,
+        3
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto"
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:02:48"
+    },
+    {
+      "set": 1,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        4,
+        4
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T15:03:10"
+    },
+    {
+      "before": [
+        4,
+        5
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z2": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z6": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        }
+      },
+      "set": 1,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:03:35"
+    },
+    {
+      "before": [
+        5,
+        5
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:04:06"
+    },
+    {
+      "before": [
+        5,
+        6
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:04:42"
+    },
+    {
+      "before": [
+        5,
+        7
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:05:54"
+    },
+    {
+      "before": [
+        5,
+        8
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z3": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z5": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z6": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        }
+      },
+      "set": 1,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:06:23"
+    },
+    {
+      "before": [
+        6,
+        8
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:06:59"
+    },
+    {
+      "before": [
+        7,
+        8
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:07:21"
+    },
+    {
+      "before": [
+        8,
+        8
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:07:49"
+    },
+    {
+      "before": [
+        9,
+        8
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:08:09"
+    },
+    {
+      "set": 1,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        9,
+        9
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z4": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z6": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            }
+          ]
+        }
+      },
+      "rotated": true,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T15:08:32"
+    },
+    {
+      "before": [
+        10,
+        9
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:08:57"
+    },
+    {
+      "before": [
+        11,
+        9
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore",
+        "notes": [
+          {
+            "text": "ciao",
+            "set": 1,
+            "timestamp": "2026-11-15T14:47"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:09:19"
+    },
+    {
+      "before": [
+        12,
+        9
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:10:40"
+    },
+    {
+      "before": [
+        13,
+        9
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Block",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:11:06"
+    },
+    {
+      "before": [
+        14,
+        9
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z6",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:12:02"
+    },
+    {
+      "set": 1,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        14,
+        10
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z3": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        }
+      },
+      "rotated": true,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T15:12:37"
+    },
+    {
+      "before": [
+        15,
+        10
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:13:14"
+    },
+    {
+      "before": [
+        16,
+        10
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:14:39"
+    },
+    {
+      "set": 1,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        16,
+        11
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z2": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z3": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z4": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z6": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        }
+      },
+      "rotated": true,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T15:14:59"
+    },
+    {
+      "before": [
+        17,
+        11
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Block",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:15:26"
+    },
+    {
+      "set": 1,
+      "kind": "substitution",
+      "zone": "Z1",
+      "in": {
+        "number": 26,
+        "name": "Amodio Alessandro",
+        "role": "Opposto"
+      },
+      "out": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "before_court": {
+        "Z1": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z3": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        }
+      },
+      "before_bench": [
+        {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        },
+        {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        },
+        {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        }
+      ]
+    },
+    {
+      "before": [
+        17,
+        12
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:16:13"
+    },
+    {
+      "before": [
+        17,
+        13
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        },
+        "Z2": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z3": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        }
+      },
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:16:40"
+    },
+    {
+      "before": [
+        18,
+        13
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:17:14"
+    },
+    {
+      "before": [
+        19,
+        13
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:17:43"
+    },
+    {
+      "before": [
+        19,
+        14
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:18:19"
+    },
+    {
+      "before": [
+        19,
+        15
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z2": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z6": {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        }
+      },
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:18:29"
+    },
+    {
+      "before": [
+        20,
+        15
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:18:41"
+    },
+    {
+      "before": [
+        20,
+        16
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:19:06"
+    },
+    {
+      "before": [
+        20,
+        17
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore",
+        "notes": [
+          {
+            "text": "ciao",
+            "set": 1,
+            "timestamp": "2026-11-15T14:47"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:19:30"
+    },
+    {
+      "before": [
+        20,
+        18
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:21:15"
+    },
+    {
+      "before": [
+        20,
+        19
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z3": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z5": {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        },
+        "Z6": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        }
+      },
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:21:50"
+    },
+    {
+      "set": 1,
+      "kind": "substitution",
+      "zone": "Z4",
+      "in": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "out": {
+        "number": 26,
+        "name": "Amodio Alessandro",
+        "role": "Opposto"
+      },
+      "before_court": {
+        "Z1": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z4": {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        },
+        "Z5": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto"
+        },
+        "Z6": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            }
+          ]
+        }
+      },
+      "before_bench": [
+        {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        },
+        {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        }
+      ]
+    },
+    {
+      "set": 1,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        21,
+        19
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T15:22:29"
+    },
+    {
+      "before": [
+        22,
+        19
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z6",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:22:58"
+    },
+    {
+      "before": [
+        22,
+        20
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:23:19"
+    },
+    {
+      "before": [
+        22,
+        21
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:23:46"
+    },
+    {
+      "before": [
+        22,
+        22
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:24:05"
+    },
+    {
+      "before": [
+        22,
+        23
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z4": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            }
+          ]
+        }
+      },
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:24:49"
+    },
+    {
+      "before": [
+        23,
+        23
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:25:41"
+    },
+    {
+      "before": [
+        24,
+        23
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:26:03"
+    },
+    {
+      "before": [
+        24,
+        24
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z3": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        }
+      },
+      "set": 1,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto",
+        "notes": [
+          {
+            "text": "segnato errore in attacco per sbaglio",
+            "set": 1,
+            "timestamp": "2026-11-15T15:26"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:26:37"
+    },
+    {
+      "before": [
+        25,
+        24
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 1,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:27:03"
+    },
+    {
+      "set": 2,
+      "kind": "set_lineup",
+      "serving": "home",
+      "lineup": {
+        "Z1": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z3": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        }
+      },
+      "before_court": {
+        "Z1": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z2": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z3": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z6": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            }
+          ]
+        }
+      },
+      "timestamp": "2026-11-15T15:29:59"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        0,
+        0
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T15:30:48"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        0,
+        1
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T15:31:10"
+    },
+    {
+      "before": [
+        0,
+        2
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z1": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z3": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        }
+      },
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:31:43"
+    },
+    {
+      "before": [
+        1,
+        2
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto",
+        "notes": [
+          {
+            "text": "segnato errore in attacco per sbaglio",
+            "set": 1,
+            "timestamp": "2026-11-15T15:26"
+          },
+          {
+            "text": "pari con err primo set",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:32:07"
+    },
+    {
+      "before": [
+        2,
+        2
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:32:41"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        3,
+        2
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T15:33:15"
+    },
+    {
+      "before": [
+        3,
+        3
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z2": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z3": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z6": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        }
+      },
+      "set": 2,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:33:36"
+    },
+    {
+      "before": [
+        4,
+        3
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:34:17"
+    },
+    {
+      "before": [
+        4,
+        4
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        }
+      },
+      "set": 2,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:34:34"
+    },
+    {
+      "before": [
+        5,
+        4
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:35:04"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        6,
+        4
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T15:35:30"
+    },
+    {
+      "before": [
+        7,
+        4
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:35:53"
+    },
+    {
+      "before": [
+        8,
+        4
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto",
+        "notes": [
+          {
+            "text": "segnato errore in attacco per sbaglio",
+            "set": 1,
+            "timestamp": "2026-11-15T15:26"
+          },
+          {
+            "text": "pari con err primo set",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:36:22"
+    },
+    {
+      "before": [
+        8,
+        5
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:36:53"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        8,
+        6
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z6": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        }
+      },
+      "rotated": true,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T15:37:12"
+    },
+    {
+      "before": [
+        9,
+        6
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:37:35"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        10,
+        6
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T15:38:05"
+    },
+    {
+      "before": [
+        11,
+        6
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:38:30"
+    },
+    {
+      "before": [
+        12,
+        6
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:39:52"
+    },
+    {
+      "before": [
+        13,
+        6
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:40:34"
+    },
+    {
+      "before": [
+        13,
+        7
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z3": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z5": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z6": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        }
+      },
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:40:55"
+    },
+    {
+      "set": 2,
+      "kind": "substitution",
+      "zone": "Z1",
+      "in": {
+        "number": 20,
+        "name": "Miceli Jacopo",
+        "role": "Opposto"
+      },
+      "out": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "before_court": {
+        "Z1": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z4": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        }
+      },
+      "before_bench": [
+        {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        },
+        {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        },
+        {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        }
+      ]
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        14,
+        7
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T15:42:06"
+    },
+    {
+      "before": [
+        15,
+        7
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 20,
+        "name": "Miceli Jacopo",
+        "role": "Opposto"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:42:12"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        15,
+        8
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T15:42:37"
+    },
+    {
+      "before": [
+        15,
+        9
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z6",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:43:00"
+    },
+    {
+      "before": [
+        15,
+        10
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        },
+        "Z2": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z4": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        }
+      },
+      "set": 2,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:43:27"
+    },
+    {
+      "before": [
+        16,
+        10
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto",
+        "notes": [
+          {
+            "text": "segnato errore in attacco per sbaglio",
+            "set": 1,
+            "timestamp": "2026-11-15T15:26"
+          },
+          {
+            "text": "pari con err primo set",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:44:04"
+    },
+    {
+      "before": [
+        17,
+        10
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore",
+        "notes": [
+          {
+            "text": "ciao",
+            "set": 1,
+            "timestamp": "2026-11-15T14:47"
+          },
+          {
+            "text": "sarebbe stata fuori forse",
+            "set": 2,
+            "timestamp": "2026-11-15T15:40"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:44:25"
+    },
+    {
+      "before": [
+        17,
+        11
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:44:54"
+    },
+    {
+      "before": [
+        17,
+        12
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z3": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        }
+      },
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:45:10"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        18,
+        12
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T15:45:53"
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        18,
+        13
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z2": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z3": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        },
+        "Z6": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        }
+      },
+      "rotated": true,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T15:46:03"
+    },
+    {
+      "set": 2,
+      "kind": "substitution",
+      "zone": "Z4",
+      "in": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "out": {
+        "number": 20,
+        "name": "Miceli Jacopo",
+        "role": "Opposto"
+      },
+      "before_court": {
+        "Z1": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        },
+        "Z5": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        }
+      },
+      "before_bench": [
+        {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        },
+        {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        }
+      ]
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        19,
+        13
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T15:46:42"
+    },
+    {
+      "before": [
+        20,
+        13
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:48:00"
+    },
+    {
+      "set": 2,
+      "kind": "substitution",
+      "zone": "Z1",
+      "in": {
+        "number": 26,
+        "name": "Amodio Alessandro",
+        "role": "Opposto"
+      },
+      "out": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "before_court": {
+        "Z1": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        }
+      },
+      "before_bench": [
+        {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        },
+        {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        },
+        {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        }
+      ]
+    },
+    {
+      "set": 2,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        20,
+        14
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        },
+        "Z2": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        }
+      },
+      "rotated": true,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T15:48:42"
+    },
+    {
+      "before": [
+        21,
+        14
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Block",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:49:28"
+    },
+    {
+      "before": [
+        21,
+        15
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z6": {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        }
+      },
+      "set": 2,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale",
+        "notes": [
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:49"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:49:46"
+    },
+    {
+      "before": [
+        22,
+        15
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:50:09"
+    },
+    {
+      "before": [
+        23,
+        15
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:50:33"
+    },
+    {
+      "before": [
+        23,
+        16
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z5": {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        },
+        "Z6": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        }
+      },
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale",
+        "notes": [
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:49"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:50:59"
+    },
+    {
+      "set": 2,
+      "kind": "substitution",
+      "zone": "Z4",
+      "in": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "out": {
+        "number": 26,
+        "name": "Amodio Alessandro",
+        "role": "Opposto"
+      },
+      "before_court": {
+        "Z1": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z4": {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        },
+        "Z5": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        }
+      },
+      "before_bench": [
+        {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        },
+        {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        }
+      ]
+    },
+    {
+      "before": [
+        24,
+        16
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 2,
+      "kind": "player",
+      "zone": "Z6",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:51:31"
+    },
+    {
+      "before": [
+        24,
+        17
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z4": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        }
+      },
+      "set": 2,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore",
+        "notes": [
+          {
+            "text": "ciao",
+            "set": 1,
+            "timestamp": "2026-11-15T14:47"
+          },
+          {
+            "text": "sarebbe stata fuori forse",
+            "set": 2,
+            "timestamp": "2026-11-15T15:40"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:52:16"
+    },
+    {
+      "set": 3,
+      "kind": "set_lineup",
+      "serving": "away",
+      "lineup": {
+        "Z1": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z3": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            },
+            {
+              "text": "asciugato sudore",
+              "set": 3,
+              "timestamp": "2026-11-15T16:08"
+            }
+          ]
+        }
+      },
+      "before_court": {
+        "Z1": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z3": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            }
+          ]
+        }
+      },
+      "timestamp": "2026-11-15T15:53:24"
+    },
+    {
+      "before": [
+        0,
+        0
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto",
+        "notes": [
+          {
+            "text": "segnato errore in attacco per sbaglio",
+            "set": 1,
+            "timestamp": "2026-11-15T15:26"
+          },
+          {
+            "text": "pari con err primo set",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:55:38"
+    },
+    {
+      "before": [
+        0,
+        1
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:56:04"
+    },
+    {
+      "before": [
+        0,
+        2
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z1": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            },
+            {
+              "text": "asciugato sudore",
+              "set": 3,
+              "timestamp": "2026-11-15T16:08"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z3": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        }
+      },
+      "set": 3,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T15:56:31"
+    },
+    {
+      "before": [
+        1,
+        2
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:56:59"
+    },
+    {
+      "before": [
+        2,
+        2
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:57:23"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        2,
+        3
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z2": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z3": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            },
+            {
+              "text": "asciugato sudore",
+              "set": 3,
+              "timestamp": "2026-11-15T16:08"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        }
+      },
+      "rotated": true,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T15:57:49"
+    },
+    {
+      "before": [
+        3,
+        3
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:58:04"
+    },
+    {
+      "before": [
+        3,
+        4
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore",
+        "notes": [
+          {
+            "text": "ciao",
+            "set": 1,
+            "timestamp": "2026-11-15T14:47"
+          },
+          {
+            "text": "sarebbe stata fuori forse",
+            "set": 2,
+            "timestamp": "2026-11-15T15:40"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:58:37"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        3,
+        5
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            },
+            {
+              "text": "asciugato sudore",
+              "set": 3,
+              "timestamp": "2026-11-15T16:08"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        }
+      },
+      "rotated": true,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T15:58:46"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        4,
+        5
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T15:59:10"
+    },
+    {
+      "before": [
+        5,
+        5
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T15:59:37"
+    },
+    {
+      "before": [
+        5,
+        6
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            },
+            {
+              "text": "asciugato sudore",
+              "set": 3,
+              "timestamp": "2026-11-15T16:08"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z6": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        }
+      },
+      "set": 3,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T16:00:04"
+    },
+    {
+      "before": [
+        6,
+        6
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T16:00:35"
+    },
+    {
+      "set": 3,
+      "kind": "substitution",
+      "zone": "Z5",
+      "in": {
+        "number": 2,
+        "name": "Florio Federico",
+        "role": "Centrale"
+      },
+      "out": {
+        "number": 28,
+        "name": "Selmani Matteo",
+        "role": "Centrale"
+      },
+      "before_court": {
+        "Z1": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            },
+            {
+              "text": "asciugato sudore",
+              "set": 3,
+              "timestamp": "2026-11-15T16:08"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z5": {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        "Z6": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        }
+      },
+      "before_bench": [
+        {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        },
+        {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        },
+        {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        }
+      ]
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        6,
+        7
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T16:01:13"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        6,
+        8
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T16:01:17"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        6,
+        9
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            },
+            {
+              "text": "asciugato sudore",
+              "set": 3,
+              "timestamp": "2026-11-15T16:08"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z5": {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        "Z6": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        }
+      },
+      "rotated": true,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T16:01:41"
+    },
+    {
+      "before": [
+        7,
+        9
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 2,
+        "name": "Florio Federico",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T16:01:55"
+    },
+    {
+      "before": [
+        8,
+        9
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale",
+        "notes": [
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:49"
+          },
+          {
+            "text": "asciugato sudore",
+            "set": 3,
+            "timestamp": "2026-11-15T16:08"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T16:02:19"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        8,
+        10
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            },
+            {
+              "text": "asciugato sudore",
+              "set": 3,
+              "timestamp": "2026-11-15T16:08"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z4": {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        }
+      },
+      "rotated": true,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T16:02:32"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        9,
+        10
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T16:03:47"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        9,
+        11
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T16:04:31"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        9,
+        12
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T16:04:57"
+    },
+    {
+      "before": [
+        9,
+        13
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T16:05:35"
+    },
+    {
+      "set": 3,
+      "kind": "substitution",
+      "zone": "Z1",
+      "in": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "out": {
+        "number": 4,
+        "name": "Cazzorla Matteo",
+        "role": "Palleggiatore",
+        "notes": [
+          {
+            "text": "ciao",
+            "set": 1,
+            "timestamp": "2026-11-15T14:47"
+          },
+          {
+            "text": "sarebbe stata fuori forse",
+            "set": 2,
+            "timestamp": "2026-11-15T15:40"
+          }
+        ]
+      },
+      "before_court": {
+        "Z1": {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z3": {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            },
+            {
+              "text": "asciugato sudore",
+              "set": 3,
+              "timestamp": "2026-11-15T16:08"
+            }
+          ]
+        }
+      },
+      "before_bench": [
+        {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        },
+        {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        },
+        {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        }
+      ]
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        9,
+        14
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z3": {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            },
+            {
+              "text": "asciugato sudore",
+              "set": 3,
+              "timestamp": "2026-11-15T16:08"
+            }
+          ]
+        }
+      },
+      "rotated": true,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T16:06:06"
+    },
+    {
+      "before": [
+        10,
+        14
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T16:06:37"
+    },
+    {
+      "before": [
+        11,
+        14
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T16:07:01"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        12,
+        14
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T16:07:44"
+    },
+    {
+      "before": [
+        12,
+        15
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z5",
+      "player": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale",
+        "notes": [
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:49"
+          },
+          {
+            "text": "asciugato sudore",
+            "set": 3,
+            "timestamp": "2026-11-15T16:08"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T16:08:21"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        12,
+        16
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z2": {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        "Z3": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            },
+            {
+              "text": "asciugato sudore",
+              "set": 3,
+              "timestamp": "2026-11-15T16:08"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        }
+      },
+      "rotated": true,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T16:08:43"
+    },
+    {
+      "before": [
+        13,
+        16
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T16:09:21"
+    },
+    {
+      "before": [
+        14,
+        16
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto",
+        "notes": [
+          {
+            "text": "segnato errore in attacco per sbaglio",
+            "set": 1,
+            "timestamp": "2026-11-15T15:26"
+          },
+          {
+            "text": "pari con err primo set",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T16:09:59"
+    },
+    {
+      "before": [
+        15,
+        16
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 2,
+        "name": "Florio Federico",
+        "role": "Centrale"
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T16:10:27"
+    },
+    {
+      "before": [
+        15,
+        17
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        "Z2": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            },
+            {
+              "text": "asciugato sudore",
+              "set": 3,
+              "timestamp": "2026-11-15T16:08"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        "Z6": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        }
+      },
+      "set": 3,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T16:10:58"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        16,
+        17
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T16:11:25"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        16,
+        18
+      ],
+      "before_serving": "away",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T16:11:58"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        16,
+        19
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            },
+            {
+              "text": "asciugato sudore",
+              "set": 3,
+              "timestamp": "2026-11-15T16:08"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        "Z5": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z6": {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        }
+      },
+      "rotated": true,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T16:12:33"
+    },
+    {
+      "before": [
+        17,
+        19
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T16:13:00"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        18,
+        19
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T16:13:22"
+    },
+    {
+      "before": [
+        19,
+        19
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T16:13:45"
+    },
+    {
+      "before": [
+        19,
+        20
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            },
+            {
+              "text": "asciugato sudore",
+              "set": 3,
+              "timestamp": "2026-11-15T16:08"
+            }
+          ]
+        },
+        "Z3": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        "Z4": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z5": {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        "Z6": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        }
+      },
+      "set": 3,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T16:14:14"
+    },
+    {
+      "set": 3,
+      "kind": "substitution",
+      "zone": "Z1",
+      "in": {
+        "number": 20,
+        "name": "Miceli Jacopo",
+        "role": "Opposto"
+      },
+      "out": {
+        "number": 10,
+        "name": "Sota Angelo",
+        "role": "Centrale",
+        "notes": [
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:49"
+          },
+          {
+            "text": "asciugato sudore",
+            "set": 3,
+            "timestamp": "2026-11-15T16:08"
+          }
+        ]
+      },
+      "before_court": {
+        "Z1": {
+          "number": 10,
+          "name": "Sota Angelo",
+          "role": "Centrale",
+          "notes": [
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:49"
+            },
+            {
+              "text": "asciugato sudore",
+              "set": 3,
+              "timestamp": "2026-11-15T16:08"
+            }
+          ]
+        },
+        "Z2": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        "Z3": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z4": {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        }
+      },
+      "before_bench": [
+        {
+          "number": 4,
+          "name": "Cazzorla Matteo",
+          "role": "Palleggiatore",
+          "notes": [
+            {
+              "text": "ciao",
+              "set": 1,
+              "timestamp": "2026-11-15T14:47"
+            },
+            {
+              "text": "sarebbe stata fuori forse",
+              "set": 2,
+              "timestamp": "2026-11-15T15:40"
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        },
+        {
+          "number": 26,
+          "name": "Amodio Alessandro",
+          "role": "Opposto"
+        },
+        {
+          "number": 28,
+          "name": "Selmani Matteo",
+          "role": "Centrale"
+        },
+        {
+          "number": 84,
+          "name": "Gasparini Mattia",
+          "role": "Libero"
+        }
+      ]
+    },
+    {
+      "before": [
+        20,
+        20
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z3",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T16:15:09"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        20,
+        21
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        },
+        "Z2": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        "Z3": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z4": {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        "Z5": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        }
+      },
+      "rotated": true,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T16:15:31"
+    },
+    {
+      "before": [
+        21,
+        21
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z1",
+      "player": {
+        "number": 3,
+        "name": "Necardo Fabio",
+        "role": "Palleggiatore"
+      },
+      "mode": "simple",
+      "skill": "Serve",
+      "evaluation": "#",
+      "rotated": false,
+      "timestamp": "2026-11-15T16:15:50"
+    },
+    {
+      "before": [
+        22,
+        21
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "set": 3,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 14,
+        "name": "Raimondo Alessandro",
+        "role": "Opposto",
+        "notes": [
+          {
+            "text": "segnato errore in attacco per sbaglio",
+            "set": 1,
+            "timestamp": "2026-11-15T15:26"
+          },
+          {
+            "text": "pari con err primo set",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Reception",
+      "evaluation": "=",
+      "rotated": false,
+      "timestamp": "2026-11-15T16:17:15"
+    },
+    {
+      "before": [
+        22,
+        22
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        },
+        "Z2": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z3": {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        "Z4": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z6": {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        }
+      },
+      "set": 3,
+      "kind": "player",
+      "zone": "Z2",
+      "player": {
+        "number": 21,
+        "name": "Casazza Tommaso",
+        "role": ""
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T16:17:48"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "error",
+      "label": "Errore avversari",
+      "before": [
+        23,
+        22
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "home",
+      "timestamp": "2026-11-15T16:18:29"
+    },
+    {
+      "set": 3,
+      "kind": "opponent",
+      "type": "point",
+      "label": "Punto avversari",
+      "before": [
+        24,
+        22
+      ],
+      "before_serving": "home",
+      "before_court": null,
+      "rotated": false,
+      "serving_after": "away",
+      "timestamp": "2026-11-15T16:19:50"
+    },
+    {
+      "before": [
+        24,
+        23
+      ],
+      "before_serving": "away",
+      "before_court": {
+        "Z1": {
+          "number": 21,
+          "name": "Casazza Tommaso",
+          "role": ""
+        },
+        "Z2": {
+          "number": 2,
+          "name": "Florio Federico",
+          "role": "Centrale"
+        },
+        "Z3": {
+          "number": 14,
+          "name": "Raimondo Alessandro",
+          "role": "Opposto",
+          "notes": [
+            {
+              "text": "segnato errore in attacco per sbaglio",
+              "set": 1,
+              "timestamp": "2026-11-15T15:26"
+            },
+            {
+              "text": "pari con err primo set",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            }
+          ]
+        },
+        "Z4": {
+          "number": 8,
+          "name": "Giordano Samuele",
+          "role": "",
+          "notes": [
+            {
+              "text": "miracolo",
+              "set": 1,
+              "timestamp": "2026-11-15T15:01"
+            },
+            {
+              "text": "bel mani fuori",
+              "set": 2,
+              "timestamp": "2026-11-15T15:33"
+            },
+            {
+              "text": "invasione",
+              "set": 2,
+              "timestamp": "2026-11-15T15:34"
+            }
+          ]
+        },
+        "Z5": {
+          "number": 20,
+          "name": "Miceli Jacopo",
+          "role": "Opposto"
+        },
+        "Z6": {
+          "number": 3,
+          "name": "Necardo Fabio",
+          "role": "Palleggiatore"
+        }
+      },
+      "set": 3,
+      "kind": "player",
+      "zone": "Z4",
+      "player": {
+        "number": 8,
+        "name": "Giordano Samuele",
+        "role": "",
+        "notes": [
+          {
+            "text": "miracolo",
+            "set": 1,
+            "timestamp": "2026-11-15T15:01"
+          },
+          {
+            "text": "bel mani fuori",
+            "set": 2,
+            "timestamp": "2026-11-15T15:33"
+          },
+          {
+            "text": "invasione",
+            "set": 2,
+            "timestamp": "2026-11-15T15:34"
+          }
+        ]
+      },
+      "mode": "simple",
+      "skill": "Attack",
+      "evaluation": "#",
+      "rotated": true,
+      "timestamp": "2026-11-15T16:20:19"
+    }
+  ],
+  "set_scores": [
+    [
+      26,
+      24
+    ],
+    [
+      25,
+      17
+    ],
+    [
+      25,
+      23
+    ]
+  ],
+  "court": {
+    "Z1": {
+      "number": 2,
+      "name": "Florio Federico",
+      "role": "Centrale"
+    },
+    "Z2": {
+      "number": 14,
+      "name": "Raimondo Alessandro",
+      "role": "Opposto",
+      "notes": [
+        {
+          "text": "segnato errore in attacco per sbaglio",
+          "set": 1,
+          "timestamp": "2026-11-15T15:26"
+        },
+        {
+          "text": "pari con err primo set",
+          "set": 2,
+          "timestamp": "2026-11-15T15:33"
+        }
+      ]
+    },
+    "Z3": {
+      "number": 8,
+      "name": "Giordano Samuele",
+      "role": "",
+      "notes": [
+        {
+          "text": "miracolo",
+          "set": 1,
+          "timestamp": "2026-11-15T15:01"
+        },
+        {
+          "text": "bel mani fuori",
+          "set": 2,
+          "timestamp": "2026-11-15T15:33"
+        },
+        {
+          "text": "invasione",
+          "set": 2,
+          "timestamp": "2026-11-15T15:34"
+        }
+      ]
+    },
+    "Z4": {
+      "number": 20,
+      "name": "Miceli Jacopo",
+      "role": "Opposto"
+    },
+    "Z5": {
+      "number": 3,
+      "name": "Necardo Fabio",
+      "role": "Palleggiatore"
+    },
+    "Z6": {
+      "number": 21,
+      "name": "Casazza Tommaso",
+      "role": ""
+    }
+  },
+  "bench": [
+    {
+      "number": 4,
+      "name": "Cazzorla Matteo",
+      "role": "Palleggiatore",
+      "notes": [
+        {
+          "text": "ciao",
+          "set": 1,
+          "timestamp": "2026-11-15T14:47"
+        },
+        {
+          "text": "sarebbe stata fuori forse",
+          "set": 2,
+          "timestamp": "2026-11-15T15:40"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "name": "Sota Angelo",
+      "role": "Centrale",
+      "notes": [
+        {
+          "text": "invasione",
+          "set": 2,
+          "timestamp": "2026-11-15T15:49"
+        },
+        {
+          "text": "asciugato sudore",
+          "set": 3,
+          "timestamp": "2026-11-15T16:08"
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "name": "Amodio Alessandro",
+      "role": "Opposto"
+    },
+    {
+      "number": 28,
+      "name": "Selmani Matteo",
+      "role": "Centrale"
+    },
+    {
+      "number": 84,
+      "name": "Gasparini Mattia",
+      "role": "Libero"
+    }
+  ],
+  "lineup_required": true,
+  "serving": "away"
+}
