@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Volley Scout · {{ coach.name or 'Allenatore' }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <div>
+        <h1>🏐 Volley Scout · {{ coach.name or 'Allenatore' }}</h1>
+        <p>
+          Ruolo: <strong>{{ coach.role or 'Coach' }}</strong>
+        </p>
+      </div>
+    </header>
+
+    <section class="coach-summary" style="background: #fff; border-radius: 14px; padding: 16px; margin-bottom: 16px; box-shadow: 0 2px 10px #00000010;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;">
+    <div>
+      <h2 style="margin: 0;">📋 Riepilogo Allenatore · {{ summary.coach_name }}</h2>
+      <small style="color: #59656c;">
+        Ruolo: <strong>{{ summary.coach_role }}</strong> ·
+        DB: <code>{{ summary.db_file }}</code>
+      </small>
+    </div>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-top: 14px;">
+    <div style="background: #f3f6f8; padding: 10px 12px; border-radius: 10px;">
+      <small style="color: #59656c;">Squadre</small>
+      <div style="font-size: 1.4rem; font-weight: 700;">{{ summary.totals.teams }}</div>
+    </div>
+    <div style="background: #f3f6f8; padding: 10px 12px; border-radius: 10px;">
+      <small style="color: #59656c;">Atleti totali</small>
+      <div style="font-size: 1.4rem; font-weight: 700;">{{ summary.totals.players }}</div>
+    </div>
+    <div style="background: #f3f6f8; padding: 10px 12px; border-radius: 10px;">
+      <small style="color: #59656c;">Partite a DB</small>
+      <div style="font-size: 1.4rem; font-weight: 700;">{{ summary.totals.matches }}</div>
+    </div>
+    <div style="background: #f3f6f8; padding: 10px 12px; border-radius: 10px;">
+      <small style="color: #59656c;">Note giocatori</small>
+      <div style="font-size: 1.4rem; font-weight: 700;">{{ summary.totals.notes }}</div>
+    </div>
+    <div style="background: #f3f6f8; padding: 10px 12px; border-radius: 10px;">
+      <small style="color: #59656c;">File salvati / Report</small>
+      <div style="font-size: 1.4rem; font-weight: 700;">{{ summary.totals.exports }} / {{ summary.totals.reports }}</div>
+    </div>
+  </div>
+
+  <div style="margin-top: 14px; overflow-x: auto;">
+    <table style="width: 100%; border-collapse: collapse; font-size: 0.92rem;">
+      <thead>
+        <tr style="border-bottom: 2px solid #d8dee3; text-align: left;">
+          <th style="padding: 8px;">Squadra</th>
+          <th style="padding: 8px;">Atleti</th>
+          <th style="padding: 8px;">Partite DB</th>
+          <th style="padding: 8px;">Note</th>
+          <th style="padding: 8px;">File (.json/.ovs)</th>
+          <th style="padding: 8px;">Report</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for t in summary.teams %}
+        <tr style="border-bottom: 1px solid #eceff1; {% if t.slug == summary.active_team %}background: #eef8f2; font-weight: 600;{% endif %}">
+          <td style="padding: 8px;">{{ t.team_name }} <code>({{ t.slug }})</code></td>
+          <td style="padding: 8px;">{{ t.players_count }}</td>
+          <td style="padding: 8px;">{{ t.matches_count }}</td>
+          <td style="padding: 8px;">{{ t.notes_count }}</td>
+          <td style="padding: 8px;">{{ t.exports_count }}</td>
+          <td style="padding: 8px;">{{ t.reports_count }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+    <section>
+      <h2>Le tue squadre</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 12px;">
+        {% for t in teams %}
+        <div style="background: #fff; border: 2px solid {% if t.slug == active_team %}#176b45{% else %}#d8dee3{% endif %}; border-radius: 10px; padding: 16px;">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h3 style="margin: 0;">{{ t.team_name }}</h3>
+            {% if t.slug == active_team %}
+            <span style="background: #dff2e8; color: #176b45; padding: 2px 8px; border-radius: 999px; font-size: 0.8rem; font-weight: 700;">ATTIVA</span>
+            {% endif %}
+          </div>
+
+          <p style="margin: 8px 0 14px; color: #555; font-size: 0.92rem;">
+            Cartella: <code>teams/{{ t.slug }}/team.json</code><br>
+            Giocatori: <strong>{{ t.players_count }}</strong>
+            · DB: <code>scout.db</code> {% if t.has_db %}(presente){% else %}(nuovo){% endif %}
+          </p>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            {% if 'scouting' in plugins %}
+            <button type="button" class="point" onclick="goTeam('{{ t.slug }}', '/scout')">📋 Scout</button>
+            {% endif %}
+            {% if 'coach' in plugins %}
+            <button type="button" onclick="goTeam('{{ t.slug }}', '/coach')">👨‍🏫 Giocatori</button>
+            {% endif %}
+            {% if 'calendar_mod' in plugins %}
+            <button type="button" onclick="goTeam('{{ t.slug }}', '/calendar')">📅 Calendario</button>
+            {% endif %}
+          </div>
+        </div>
+        {% else %}
+        <p>Nessuna squadra trovata in <code>config.json</code>.</p>
+        {% endfor %}
+      </div>
+    </section>
+  </main>
+
+  <script>
+    async function goTeam(teamSlug, url) {
+      const res = await fetch('/api/select-team', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ team: teamSlug })
+      });
+      if (res.ok) {
+        window.location.href = url;
+      }
+    }
+  </script>
+</body>
+</html>

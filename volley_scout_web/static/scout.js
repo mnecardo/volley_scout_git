@@ -1,0 +1,13 @@
+let state=null, selected='Z1'; const fundamentals=['Battuta','Attacco','Ricezione / Difesa','Muro'];
+async function call(url,data={}){const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const j=await r.json();if(!r.ok){status(j.error);return state}state=j;render();return j}
+function status(t){document.querySelector('#status').textContent=t}
+function render(){home.textContent=state.home;away.textContent=state.away;document.querySelector('#set').textContent='SET '+state.set;setScores.textContent=state.set_scores.map(x=>x.join('-')).join(' · ');document.querySelectorAll('.zone').forEach(b=>{const z=b.dataset.zone,p=state.court[z];b.innerHTML=`<small>${z}</small><br>#${p.number} ${p.name}<br><small>${p.role||''}</small>`;b.classList.toggle('selected',z===selected)});const p=state.court[selected];document.querySelector('#selected').textContent=`${selected} · #${p.number} ${p.name}`;document.querySelector('#bench').innerHTML=state.bench.length?state.bench.map(p=>`<button onclick="substitute(${p.number})">ENTRA #${p.number} ${p.name}<br><small>${p.role||''}</small></button>`).join(''):'Nessun giocatore in panchina'}
+function select(z){selected=z;render();status('Zona selezionata: '+z)}
+function action(o,f){const p=state.court[selected];call('/api/action',{zone:selected,outcome:o,fundamental:f});status(`#${p.number} ${p.name} · ${o} · ${f}`)}
+function opponent(type){call('/api/opponent',{type});status(type==='point'?'Punto avversari':'Errore avversari')}
+function rotate(){call('/api/rotate');status('Rotazione effettuata')}
+function undo(){call('/api/undo');status('Ultima operazione annullata')}
+function closeSet(){if(confirm('Chiudere il set corrente?'))call('/api/close-set')}
+function substitute(n){const out=state.court[selected];if(confirm(`Sostituire #${out.number} ${out.name} in ${selected}?`)){call('/api/substitution',{zone:selected,bench_number:n});status('Sostituzione registrata')}}
+async function saveGame(){const j=await call('/api/save');if(j.file)status('Partita salvata in data/'+j.file)}
+document.querySelectorAll('.zone').forEach(b=>b.addEventListener('click',()=>select(b.dataset.zone)));document.querySelector('#actions').innerHTML=fundamentals.map(f=>`<div class="action"><b>${f}</b><button class="point" onclick="action('Punto','${f}')">+ PUNTO</button><button class="error" onclick="action('Errore','${f}')">− ERRORE</button></div>`).join('');fetch('/api/state').then(r=>r.json()).then(j=>{state=j;render()});

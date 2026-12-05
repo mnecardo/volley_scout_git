@@ -1,0 +1,23 @@
+{
+  "coach": {
+    "id": "MARTINO_CAZZORLA",
+    "name": "Martino Cazzorla",
+    "role": "Coach",
+    "usb_id": "MARTINO_CAZZORLA",
+    "teams": [
+      {
+        "slug": "U17M",
+        "label": "Under 17 Maschile",
+        "team_file": "team.json"
+      },
+      {
+        "slug": "DM",
+        "label": "Serie D Maschile",
+        "team_file": "team.json"
+      }
+    ]
+  },
+  "plugins": [
+    "scouting"
+  ]
+}

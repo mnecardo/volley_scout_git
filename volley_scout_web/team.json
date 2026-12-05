@@ -1,0 +1,53 @@
+{
+  "team_name": "Mia Squadra",
+  "players": [
+    {
+      "number": 7,
+      "name": "Rossi",
+      "role": "Schiacciatore"
+    },
+    {
+      "number": 10,
+      "name": "Bianchi",
+      "role": "Centrale"
+    },
+    {
+      "number": 12,
+      "name": "Neri",
+      "role": "Opposto"
+    },
+    {
+      "number": 2,
+      "name": "Villa",
+      "role": "Schiacciatore"
+    },
+    {
+      "number": 15,
+      "name": "Gallo",
+      "role": "Libero"
+    },
+    {
+      "number": 4,
+      "name": "Verdi",
+      "role": "Palleggiatore"
+    },
+    {
+      "number": 8,
+      "name": "Blu",
+      "role": "Centrale"
+    },
+    {
+      "number": 11,
+      "name": "Grigi",
+      "role": "Schiacciatore"
+    }
+  ],
+  "starting_lineup": {
+    "Z4": 7,
+    "Z3": 10,
+    "Z2": 12,
+    "Z5": 2,
+    "Z6": 15,
+    "Z1": 4
+  }
+}

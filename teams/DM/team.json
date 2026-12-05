@@ -1,0 +1,83 @@
+{
+  "team_name": "DM",
+  "players": [
+    {
+      "number": 3,
+      "name": "Maffezzoni Filippo",
+      "role": ""
+    },
+    {
+      "number": 4,
+      "name": "Siano Antonio Giuseppe",
+      "role": ""
+    },
+    {
+      "number": 5,
+      "name": "Agoglia Alessandro",
+      "role": ""
+    },
+    {
+      "number": 6,
+      "name": "Bona Andrea",
+      "role": ""
+    },
+    {
+      "number": 8,
+      "name": "Necardo Fabio",
+      "role": ""
+    },
+    {
+      "number": 11,
+      "name": "Vallania Alessandro",
+      "role": ""
+    },
+    {
+      "number": 12,
+      "name": "Gallo Alberto",
+      "role": ""
+    },
+    {
+      "number": 13,
+      "name": "Carioti Andrea",
+      "role": ""
+    },
+    {
+      "number": 21,
+      "name": "Casazza Tommaso",
+      "role": ""
+    },
+    {
+      "number": 22,
+      "name": "Bonifacio Matteo",
+      "role": "Libero"
+    },
+    {
+      "number": 24,
+      "name": "Minniti Nicolas",
+      "role": "Libero"
+    },
+    {
+      "number": 44,
+      "name": "Camuffa Mattia",
+      "role": ""
+    },
+    {
+      "number": 54,
+      "name": "Trombone Edoardo",
+      "role": ""
+    },
+    {
+      "number": 55,
+      "name": "Trombone Lorenzo",
+      "role": ""
+    }
+  ],
+  "starting_lineup": {
+    "Z4": 3,
+    "Z3": 4,
+    "Z2": 5,
+    "Z5": 6,
+    "Z6": 8,
+    "Z1": 11
+  }
+}

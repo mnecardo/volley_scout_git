@@ -1,0 +1,787 @@
+:root{
+    font-family: Arial, sans-serif;
+    color: #0f172a;
+    background: #eef2f7;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+html, body{
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0.08);
+}
+
+main.container{
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 8px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+h1, h2{
+    margin: .4rem 0 .6rem;
+    color: #001f5b; /* Blu Volley Vercelli */
+}
+
+header, .mode-panel, section, .toolbar{
+    background: #fff;
+    border-radius: 14px;
+    padding: 12px 14px;
+    margin-bottom: 0;
+    box-shadow: 0 4px 14px rgba(0, 31, 91, 0.08);
+    border: 1px solid #d1dce6;
+}
+
+main.container > header{
+    padding: 8px 12px;
+}
+
+main.container > header h1{
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 1.2;
+}
+
+/* Griglia principale: campo a sinistra, scheda giocatore/panchina/riepilogo a destra */
+.scout-main-grid{
+    display: grid;
+    grid-template-columns: 1.85fr 1fr;
+    gap: 12px;
+    align-items: start;
+}
+
+.scout-main-grid.bench-is-collapsed{
+    grid-template-columns: 1.85fr 1fr;
+}
+
+.court-column{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.right-column{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.event-note-wrapper{
+    margin: 0;
+}
+
+.event-note-wrapper input{
+    width: 100%;
+    min-height: 40px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 0.9rem;
+}
+
+.scoreboard{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    text-align: center;
+    align-items: center;
+}
+
+.scoreboard div{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.scoreboard strong{
+    font-size: 2rem;
+    color: #001f5b;
+}
+
+.mode-panel{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.mode-panel button.active{
+    background: #001f5b;
+    color: #ffcc00; /* Accento Giallo Logo */
+}
+
+.court-wrap{
+    padding: 8px 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.net{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 6px 8px;
+    background: #001f5b;
+    color: #ffcc00;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    border-radius: 8px;
+}
+
+.net button{
+    min-height: 42px;
+    padding: 6px 11px;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.court{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    background: #001f5b;
+    padding: 8px;
+    border-radius: 10px;
+}
+
+.zone{
+    min-height: 76px;
+    background: #fff3cd; /* Tonalità Giallo Chiaro Campo */
+    border: 2px solid #001f5b;
+    border-radius: 10px;
+    font-size: 0.96rem;
+    color: #0f172a;
+    font-weight: bold;
+    padding: 8px;
+    overflow: visible;
+}
+
+.zone.selected{
+    outline: 4px solid #ffcc00;
+    background: #ffe680;
+}
+
+.zone-player{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+/* Schede comprimibili */
+.card-collapsible-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.card-toggle-btn{
+    min-height: 38px;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.card-is-collapsed > .card-body{
+    display: none !important;
+}
+
+.card-is-collapsed .card-collapsible-header{
+    margin-bottom: 0;
+}
+
+/* Bottoni quadrati, distanziati e anti-doppio tocco */
+button, .button, .zone, .bench button, .actions button{
+    touch-action: manipulation;
+    border: 0;
+    border-radius: 10px;
+    padding: 10px 13px;
+    cursor: pointer;
+    background: #e2e8f0;
+    color: #001f5b;
+    text-decoration: none;
+    font-weight: 600;
+    user-select: none;
+    -webkit-user-select: none;
+    transition: background 0.2s, transform 0.06s, opacity 0.15s;
+}
+
+button:hover{
+    opacity: 0.92;
+}
+
+button:active, .button:active, .zone:active{
+    transform: scale(0.95);
+}
+
+button.is-cooling, .zone.is-cooling{
+    pointer-events: none;
+    opacity: 0.65;
+}
+
+.point{
+    background: #166534; /* Verde punto */
+    color: white;
+}
+
+.error, .danger{
+    background: #991b1b; /* Rosso errore */
+    color: white;
+}
+
+.actions-section, .bench-section{
+    margin: 0;
+    padding: 10px 12px;
+}
+
+.player-actions-below-notes{
+    margin-top: 6px;
+    padding-top: 6px;
+}
+
+.player-actions-below-notes > strong{
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+}
+
+#actions, .actions{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    min-height: 52px;
+    visibility: visible;
+    opacity: 1;
+}
+
+#actions button, .actions button{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    min-width: 56px;
+    min-height: 56px;
+    padding: 4px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    visibility: visible;
+    opacity: 1;
+}
+
+.action{
+    border: 1px solid #cbd5e1;
+    padding: 10px;
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+.action b{
+    display: block;
+    margin-bottom: 8px;
+}
+
+.action-buttons{
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.bench-hint{
+    font-size: 0.78rem;
+    margin: 0 0 8px 0;
+    opacity: 0.8;
+}
+
+.bench{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.bench button{
+    width: 100%;
+    min-height: 46px;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    text-align: left;
+    background: #e0f2fe;
+    border: 1px solid #7dd3fc;
+    color: #0369a1;
+}
+
+/* Statistiche, ultimi punti e note sotto i giocatori */
+.player-summary-grid{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+    margin: 6px 0 10px 0;
+}
+
+.player-stat-box{
+    background: rgba(148, 163, 184, 0.16);
+    border-radius: 8px;
+    padding: 6px 8px;
+    text-align: center;
+    font-size: 0.78rem;
+}
+
+.player-stat-box b{
+    display: block;
+    font-size: 0.98rem;
+}
+
+.recent-points-list{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-height: 110px;
+    overflow-y: auto;
+    margin: 6px 0 10px 0;
+}
+
+.recent-point-item{
+    background: rgba(148, 163, 184, 0.12);
+    border-left: 3px solid #16a34a;
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 0.8rem;
+}
+
+.status{
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #dbeafe;
+    color: #1e40af;
+    margin: 0;
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+.toolbar{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+    padding: 8px 12px;
+}
+
+.toolbar button, .toolbar a.button{
+    min-height: 44px;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.report table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.report th, .report td{
+    border: 1px solid #cbd5e1;
+    padding: 8px;
+    text-align: center;
+}
+
+.report th{
+    background: #001f5b;
+    color: #fff;
+}
+
+.report th:first-child, .report td:first-child{
+    text-align: left;
+}
+
+@media(max-width: 850px){
+    .scout-main-grid,
+    .scout-main-grid.bench-is-collapsed{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 650px){
+    .container{padding: 4px;}
+    .zone{min-height: 70px; padding: 6px;}
+    .scoreboard strong{font-size: 1.5rem;}
+    .mode-panel{align-items: flex-start; gap: 10px; flex-direction: column;}
+}
+
+.hidden{display: none !important;}
+
+.lineup-panel{
+    border: 2px solid #001f5b;
+}
+
+.lineup-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    background: #fff3cd;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.lineup-grid label{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-weight: 700;
+}
+
+.lineup-grid select{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    background: white;
+}
+
+.lineup-actions{
+    margin-top: 12px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.lineup-editor{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 16px;
+}
+
+.lineup-net{
+    text-align: center;
+    background: #001f5b;
+    color: #ffcc00;
+    font-weight: 700;
+    padding: 6px;
+}
+
+.lineup-court{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    background: #001f5b;
+    padding: 8px;
+}
+
+.lineup-zone{
+    min-height: 120px;
+    background: #fff3cd;
+    border: 2px dashed #001f5b;
+    border-radius: 9px;
+    padding: 7px;
+}
+
+.lineup-zone.drag-over{
+    background: #dcfce7;
+    border-color: #166534;
+}
+
+.lineup-slot{
+    margin-top: 6px;
+}
+
+.empty-slot{
+    display: flex;
+    min-height: 67px;
+    align-items: center;
+    justify-content: center;
+    color: #854d0e;
+}
+
+.lineup-roster{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    max-height: 390px;
+    overflow: auto;
+}
+
+.lineup-player{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    background: #fff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 9px;
+    cursor: grab;
+    touch-action: manipulation;
+}
+
+.lineup-player.picked{
+    outline: 3px solid #001f5b;
+    background: #eff6ff;
+}
+
+.lineup-player small{
+    color: #64748b;
+}
+
+.remove-player{
+    position: absolute;
+    right: 7px;
+    top: 3px;
+    font-size: 22px;
+    color: #991b1b;
+    cursor: pointer;
+}
+
+.player-actions{
+    margin-top: 8px;
+    padding-top: 7px;
+    border-top: 1px solid rgba(0,31,91,0.15);
+    display: grid;
+    gap: 5px;
+    text-align: left;
+}
+
+.player-skill{
+    display: grid;
+    grid-template-columns: 76px 1fr;
+    align-items: center;
+    gap: 5px;
+}
+
+.player-skill > span{
+    font-size: .72rem;
+    font-weight: 700;
+}
+
+.player-skill > div{
+    display: flex;
+    gap: 3px;
+    flex-wrap: wrap;
+}
+
+.mini-action{
+    min-width: 31px;
+    padding: 6px 7px;
+    border-radius: 6px;
+    font-size: .72rem;
+    line-height: 1;
+}
+
+.mini-action.point{background: #166534; color: #fff;}
+.mini-action.error{background: #991b1b; color: #fff;}
+
+.serve-selector{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 14px;
+    padding: 12px;
+    background: #f1f5f9;
+    border-radius: 10px;
+}
+
+.serve-selector button.active-serving{
+    background: #001f5b;
+    color: #ffcc00;
+    outline: 3px solid #ffcc00;
+}
+
+.new-match-panel{
+    border: 2px solid #001f5b;
+}
+
+/* ==========================================
+   TEMA SCURO (BLU VOLLEY VERCELLI + ORO)
+   ========================================== */
+:root[data-theme="dark"]{
+    color-scheme: dark;
+}
+
+:root[data-theme="dark"] body{
+    background: #050b14;
+    color: #f1f5f9;
+}
+
+:root[data-theme="dark"] h1,
+:root[data-theme="dark"] h2{
+    color: #ffcc00;
+}
+
+:root[data-theme="dark"] header,
+:root[data-theme="dark"] .mode-panel,
+:root[data-theme="dark"] section,
+:root[data-theme="dark"] .toolbar{
+    background: #0d1b2a;
+    color: #f1f5f9;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+    border: 1px solid #1b263b;
+}
+
+:root[data-theme="dark"] .scoreboard strong{
+    color: #ffcc00;
+}
+
+:root[data-theme="dark"] .status{
+    background: #1e293b;
+    color: #93c5fd;
+    border: 1px solid #334155;
+}
+
+:root[data-theme="dark"] button,
+:root[data-theme="dark"] .button{
+    background: #1b263b;
+    color: #f1f5f9;
+    border: 1px solid #415a77;
+}
+
+:root[data-theme="dark"] button:hover{
+    background: #415a77;
+}
+
+:root[data-theme="dark"] .point{
+    background: #15803d;
+    color: #fff;
+}
+
+:root[data-theme="dark"] .error,
+:root[data-theme="dark"] .danger{
+    background: #b91c1c;
+    color: #fff;
+}
+
+:root[data-theme="dark"] .zone{
+    background: #1b263b;
+    color: #ffcc00;
+    border: 2px solid #415a77;
+}
+
+:root[data-theme="dark"] .zone.selected{
+    background: #27374d;
+    outline-color: #ffcc00;
+}
+
+:root[data-theme="dark"] .court,
+:root[data-theme="dark"] .lineup-court{
+    background: #0a1118;
+}
+
+:root[data-theme="dark"] .net,
+:root[data-theme="dark"] .lineup-net{
+    background: #1b2630;
+    color: #ffcc00;
+}
+
+:root[data-theme="dark"] .lineup-zone{
+    background: #1b263b;
+    color: #ffcc00;
+    border-color: #415a77;
+}
+
+:root[data-theme="dark"] .lineup-player,
+:root[data-theme="dark"] .team-name-field input,
+:root[data-theme="dark"] .new-roster-row input,
+:root[data-theme="dark"] .new-roster-row select,
+:root[data-theme="dark"] .lineup-grid select{
+    background: #132238;
+    color: #f1f5f9;
+    border-color: #415a77;
+}
+
+:root[data-theme="dark"] .bench button{
+    background: #0f2942;
+    color: #7dd3fc;
+    border-color: #1e3a8a;
+}
+
+:root[data-theme="dark"] .action{
+    border-color: #334155;
+    background: #0f172a;
+}
+
+:root[data-theme="dark"] .serve-selector{
+    background: #0d1b2a;
+    border: 1px solid #1b263b;
+}
+
+:root[data-theme="dark"] .serve-selector button.active-serving{
+    background: #ffcc00;
+    color: #050b14;
+    outline: 3px solid #001f5b;
+}
+
+:root[data-theme="dark"] .inline-actions-note,
+:root[data-theme="dark"] .lineup-player small{
+    color: #94a3b8;
+}
+
+:root[data-theme="dark"] .report th{
+    background: #132238;
+    color: #ffcc00;
+}
+
+:root[data-theme="dark"] .report th,
+:root[data-theme="dark"] .report td{
+    border-color: #334155;
+}
+
+.serving-badge{
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 16px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.serving-badge.home{
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.serving-badge.away{
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+:root[data-theme="dark"] .serving-badge.home{
+    background-color: #064e3b;
+    color: #a7f3d0;
+}
+
+:root[data-theme="dark"] .serving-badge.away{
+    background-color: #7f1d1d;
+    color: #fecaca;
+}
+
+.court-bottom-controls{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+    padding-top: 6px;
+}
+
+.court-bottom-controls button{
+    flex: 1 1 auto;
+    min-height: 42px;
+    padding: 6px 11px;
+    font-size: 0.84rem;
+    font-weight: 600;
+}

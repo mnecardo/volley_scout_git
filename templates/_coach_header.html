@@ -1,0 +1,25 @@
+{% set c = coach if coach is defined and coach else (summary.coach if summary is defined and summary.coach else {}) %}
+<header class="card coach-header">
+  <div>
+    <h1 style="margin: 0; font-size: 1.35rem;">
+      🏐 {{ c.name or 'Martino Cazzorla' }}
+    </h1>
+    <p class="coach-meta">
+      Ruolo: <strong>{{ c.role or 'Coach' }}</strong>
+      {% if c.id %} · ID: <code>{{ c.id }}</code>{% endif %}
+      {% if selected_team is defined and selected_team.slug %}
+        · Squadra: <strong>{{ selected_team.label or selected_team.team_name or selected_team.slug }}</strong>
+      {% endif %}
+      {% if summary is defined and summary.db_file %}
+        · DB: <code>{{ summary.db_file }}</code>
+      {% endif %}
+    </p>
+  </div>
+
+  <div class="coach-header-right">
+    {% if request.path != '/' %}
+    <a class="button secondary" href="/">🏠 Home</a>
+    {% endif %}
+    <button id="themeToggle" type="button" class="secondary" onclick="toggleHomeTheme()">🌙 Tema scuro</button>
+  </div>
+</header>

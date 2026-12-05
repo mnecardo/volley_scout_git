@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="it">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <title>Volley Scout</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<main class="container">
+
+    <!-- HEADER -->
+    <header>
+        <div class="topbar" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+            <h1 style="margin: 0; font-size: 1.15rem;">Volley Scout <span style="font-weight: normal; font-size: 0.95rem; opacity: 0.8;">| {{ team.team_name }}</span></h1>
+
+            <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                <a class="button" href="/" style="min-height: 38px; padding: 5px 10px; font-size: 0.8rem; display: inline-flex; align-items: center;">🏠 Menu</a>
+                <div class="mode-panel" style="margin: 0; padding: 0; background: transparent; box-shadow: none;">
+                    <div style="display: flex; gap: 8px;">
+                        <button type="button" data-mode="simple" style="min-height: 38px; padding: 5px 11px; font-size: 0.78rem;">SEMPLICE</button>
+                        <button type="button" data-mode="full" style="min-height: 38px; padding: 5px 11px; font-size: 0.78rem;">COMPLETA</button>
+                    </div>
+                </div>
+                <button id="themeToggle" class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="Cambia tema" style="min-height: 38px; padding: 5px 10px; font-size: 0.78rem;">🌙 Tema</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- GRIGLIA PRINCIPALE: Campo a sinistra, Azioni + Panchina + Riepilogo/Note Giocatore a destra -->
+    <div id="scoutGrid" class="scout-main-grid">
+
+        <!-- Colonna Sinistra: Nota, Rete/Punteggio, Campo e Stato -->
+        <div class="court-column">
+
+            <div class="event-note-wrapper">
+                <input type="text" id="eventNoteInput" placeholder="Nota opzionale per la prossima azione...">
+            </div>
+
+            <section id="startMatchModal" class="start-match-card" style="background: var(--card-bg, #1c242b); border: 2px solid var(--primary-color, #2ea043); border-radius: 14px; padding: 20px; margin-bottom: 16px;">
+  <h2 style="margin-top: 0;">🏐 Come vuoi iniziare la sessione di Scout?</h2>
+  <p style="opacity: 0.85; margin-bottom: 16px;">
+    Squadra corrente: <strong id="startModalTeamSlug">{{ selected_team.slug if selected_team is defined else 'U17M' }}</strong> ·
+    Puoi iniziare una nuova partita oppure recuperare un file <code>.ovs</code> / <code>.ovs.json</code> salvato.
+  </p>
+
+  <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+    <button type="button" class="point" onclick="chooseNewMatch()">
+      ➕ Avvia nuova partita
+    </button>
+    <button type="button" onclick="triggerLoadOvsFromStart()">
+      📂 Recupera file OVS
+    </button>
+  </div>
+
+  <input type="file" id="startOvsFileInput" accept=".ovs,.ovs.json,.json,application/json" style="display:none" onchange="handleStartOvsFile(event)">
+</section>
+
+      <section id="courtCard" class="court-wrap collapsible-card">
+                <div class="card-collapsible-header">
+                    <span style="font-weight: 700; font-size: 0.95rem;">Campo &amp; Punteggio</span>
+                    <button type="button" class="card-toggle-btn" data-card-target="courtCard" onclick="toggleCard('courtCard')">➖ Riduci</button>
+                </div>
+
+                <div class="card-body">
+                    <!-- BARRA RETE: Punteggio, Bottoni Avversari e Battuta -->
+                    <div class="net">
+
+                        <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                            <div style="background: rgba(0,0,0,0.25); padding: 5px 9px; border-radius: 8px; font-size: 0.9rem; display: flex; align-items: center; gap: 5px;">
+                                <span>NOI:</span><strong id="home" style="color: #4ade80; font-size: 1rem;">0</strong>
+                                <span>-</span>
+                                <strong id="away" style="color: #f87171; font-size: 1rem;">0</strong><span>AVV</span>
+                                <small id="set" style="margin-left: 3px; padding: 1px 5px; background: rgba(255,255,255,0.2); border-radius: 5px;">SET 1</small>
+                                <span id="setScores" style="font-size: 0.72rem; margin-left: 2px;"></span>
+                            </div>
+                            <div style="display: flex; gap: 8px;">
+                                <button type="button" onclick="opponent('point')" class="danger">+ Pt Avv</button>
+                                <button type="button" onclick="opponent('error')" class="point">Err.Avv</button>
+                            </div>
+                        </div>
+
+                        <div id="servingBadge" class="serving-badge" style="margin: 0; padding: 5px 9px; font-size: 0.78rem; border-radius: 8px;"></div>
+
+                    </div>
+
+                    <!-- CAMPO 6 ZONE -->
+                    <div class="court">
+                        <button class="zone" data-zone="Z4"></button>
+                        <button class="zone" data-zone="Z3"></button>
+                        <button class="zone" data-zone="Z2"></button>
+                        <button class="zone" data-zone="Z5"></button>
+                        <button class="zone" data-zone="Z6"></button>
+                        <button class="zone" data-zone="Z1"></button>
+                    </div>
+
+                    <!-- COMANDI SOTTO IL CAMPO -->
+                    <div class="court-bottom-controls">
+                        <button type="button" onclick="rotate()">↻ Ruota</button>
+                        <button type="button" onclick="rotateBack()">↺ Ruota -1</button>
+
+                        <button type="button" onclick="undo()">↶ Annulla</button>
+                        <button type="button" onclick="confirmAction('Chiudere il set corrente?', closeSet)" style="background: #0369a1; color: #fff;">🏁 Chiudi Set</button>
+                        <button type="button" class="danger" onclick="confirmAction('Chiudere e salvare la partita?', closeMatch)">🏁 Chiudi Partita</button>
+                    </div>
+                </div>
+            </section>
+            <div id="status" class="status">Seleziona prima una zona in campo</div>
+        </div>
+
+        <!-- Colonna Destra: Azioni sopra + Panchina + Riepilogo/Ultimi Punti/Note sotto i giocatori -->
+        <div id="benchColumn" class="right-column bench-column">
+
+            <!-- SCHEDA AZIONI GIOCATORE SELEZIONATO -->
+            <section id="playerCard" class="actions-section collapsible-card">
+                <div class="card-collapsible-header">
+                    <h2 id="selected" style="margin: 0; font-size: 0.96rem;">1. Tocca una zona in campo</h2>
+                    <button type="button" class="card-toggle-btn" data-card-target="playerCard" onclick="toggleCard('playerCard')">➖ Riduci</button>
+                </div>
+                <div id="playerCardBody" class="card-body"></div>
+            </section>
+
+            <!-- PANCHINA A DESTRA -->
+            <section id="benchCard" class="bench-section collapsible-card">
+                <div class="card-collapsible-header">
+                    <h2 style="margin: 0; font-size: 0.98rem;">Panchina</h2>
+                    <button id="toggleBenchBtn" type="button" class="card-toggle-btn bench-toggle-btn" data-card-target="benchCard" onclick="toggleBenchSize()" aria-expanded="true">
+                        ➖ Riduci
+                    </button>
+                </div>
+                <div class="card-body">
+                    <p class="bench-hint">Tocca zona in campo, poi panchina.</p>
+                    <div id="bench" class="bench"></div>
+                </div>
+            </section>
+
+            <!-- SCHEDA SOTTO I GIOCATORI: Statistiche Riepilogo + Ultimi Punti + Note Giocatore -->
+            <section id="playerDetailsCard" class="bench-section collapsible-card">
+                <div class="card-collapsible-header">
+                    <h2 id="playerDetailsTitle" style="margin: 0; font-size: 0.96rem;">Statistiche, Ultimi Punti &amp; Note</h2>
+                    <button type="button" class="card-toggle-btn" data-card-target="playerDetailsCard" onclick="toggleCard('playerDetailsCard')">➖ Riduci</button>
+                </div>
+                <div id="playerDetailsBody" class="card-body"></div>
+            </section>
+
+        </div>
+
+    </div>
+
+    <!-- Pannelli Modali Nascosti -->
+    <section id="newMatchPanel" class="new-match-panel hidden">
+        <h2>Nuova partita</h2>
+        <p>Imposta la nuova rosa. Dopo il salvataggio passerai alla formazione iniziale del SET 1.</p>
+        <label class="team-name-field">
+            Nome squadra
+            <input id="newTeamName" type="text" placeholder="Mia Squadra">
+        </label>
+        <div class="roster-editor-head">
+            <h3>Roster</h3>
+            <button type="button" onclick="addRosterRow()">+ Giocatore</button>
+        </div>
+        <div id="newRosterRows" class="new-roster-rows"></div>
+        <div class="lineup-actions" style="gap: 10px;">
+            <button type="button" onclick="cancelNewMatch()">Annulla</button>
+            <button type="button" class="point" onclick="createNewMatch()">Crea partita</button>
+        </div>
+    </section>
+
+    <section id="lineupPanel" class="lineup-panel hidden">
+        <div class="lineup-head">
+            <h2 id="lineupTitle">Formazione iniziale</h2>
+            <p>Trascina i giocatori dalla rosa nelle 6 posizioni.</p>
+        </div>
+        <div class="lineup-editor">
+            <div>
+                <div class="lineup-net">RETE</div>
+                <div class="lineup-court">
+                    <div class="lineup-zone" data-drop-zone="Z4"><b>Z4</b><div class="lineup-slot"></div></div>
+                    <div class="lineup-zone" data-drop-zone="Z3"><b>Z3</b><div class="lineup-slot"></div></div>
+                    <div class="lineup-zone" data-drop-zone="Z2"><b>Z2</b><div class="lineup-slot"></div></div>
+                    <div class="lineup-zone" data-drop-zone="Z5"><b>Z5</b><div class="lineup-slot"></div></div>
+                    <div class="lineup-zone" data-drop-zone="Z6"><b>Z6</b><div class="lineup-slot"></div></div>
+                    <div class="lineup-zone" data-drop-zone="Z1"><b>Z1</b><div class="lineup-slot"></div></div>
+                </div>
+            </div>
+            <div>
+                <h3>Rosa</h3>
+                <div id="lineupRoster" class="lineup-roster"></div>
+            </div>
+        </div>
+        <div class="serve-selector" style="gap: 10px;">
+            <strong>Chi batte per primo?</strong>
+            <button type="button" data-serving="home" onclick="selectInitialServing('home')">🏐 NOI</button>
+            <button type="button" data-serving="away" onclick="selectInitialServing('away')">🏐 AVVERSARI</button>
+        </div>
+        <div class="lineup-actions" style="gap: 10px; flex-wrap: wrap;">
+            <button type="button" onclick="rotateLineup('left')">↺ Ruota sinistra</button>
+            <button type="button" onclick="rotateLineup('right')">↻ Ruota destra</button>
+            <button type="button" onclick="clearLineup()">Svuota</button>
+            <button type="button" class="point" onclick="confirmLineup()">Conferma</button>
+        </div>
+    </section>
+
+    <!-- Toolbar Inferiore Comprimibile -->
+    <footer id="toolbarCard" class="toolbar collapsible-card">
+        <div class="card-collapsible-header" style="width: 100%;">
+            <span style="font-weight: 700; font-size: 0.85rem;">Azioni partita &amp; File</span>
+            <button type="button" class="card-toggle-btn" data-card-target="toolbarCard" onclick="toggleCard('toolbarCard')">➖ Riduci</button>
+        </div>
+        <div class="card-body" style="display: flex; flex-wrap: wrap; gap: 10px; width: 100%;">
+            <button type="button" onclick="document.querySelector('#importFile').click()">📂 Carica OVS / Riprendi</button>
+            <input type="file" id="importFile" accept=".json,.ovs.json" style="display:none" onchange="loadGameFile(event)">
+            <button type="button" onclick="saveGame()">Salva JSON</button>
+            <button type="button" onclick="saveOvs()">Salva OVS</button>
+
+            <a class="button" href="/report">Report / Stampa</a>
+            <button type="button" class="danger" onclick="confirmAction('Avviare una nuova partita? I dati non salvati andranno persi.', openNewMatchPanel)">Nuova partita</button>
+        </div>
+<button type="button" onclick="showStartMatchModal(true)">🔄 Nuova / Carica OVS</button>
+    </footer>
+
+</main>
+
+<script>
+    const CARD_STORAGE_PREFIX = "volley_scout_card_collapsed_";
+    const BENCH_STORAGE_KEY = "volley_scout_bench_collapsed";
+
+    function applyCardState(cardId, collapsed) {
+        const card = document.getElementById(cardId);
+        if (!card) return;
+        card.classList.toggle("card-is-collapsed", collapsed);
+        const btn = card.querySelector(`.card-toggle-btn[data-card-target="${cardId}"]`);
+        if (btn) {
+            btn.textContent = collapsed ? "➕ Espandi" : "➖ Riduci";
+            btn.setAttribute("aria-expanded", String(!collapsed));
+        }
+        if (cardId === "benchCard") {
+            const grid = document.getElementById("scoutGrid");
+            const col = document.getElementById("benchColumn");
+            if (grid) grid.classList.toggle("bench-is-collapsed", collapsed);
+            if (col) col.classList.toggle("bench-collapsed", collapsed);
+            try { localStorage.setItem(BENCH_STORAGE_KEY, collapsed ? "1" : "0"); } catch (e) {}
+        }
+    }
+
+    function toggleCard(cardId) {
+        const card = document.getElementById(cardId);
+        if (!card) return;
+        const nextCollapsed = !card.classList.contains("card-is-collapsed");
+        try { localStorage.setItem(CARD_STORAGE_PREFIX + cardId, nextCollapsed ? "1" : "0"); } catch (e) {}
+        applyCardState(cardId, nextCollapsed);
+    }
+
+    function toggleBenchSize() {
+        toggleCard("benchCard");
+    }
+
+    function confirmAction(message, fn) {
+        if (window.confirm(message) && typeof fn === "function") {
+            fn();
+        }
+    }
+
+    document.addEventListener("click", (event) => {
+        const target = event.target.closest("button, .zone");
+        if (!target) return;
+
+        if (target.dataset.tapLock === "1") {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+            return;
+        }
+
+        target.dataset.tapLock = "1";
+        target.classList.add("is-cooling");
+        setTimeout(() => {
+            delete target.dataset.tapLock;
+            target.classList.remove("is-cooling");
+        }, 350);
+    }, true);
+
+    let lastTouchEnd = 0;
+    document.addEventListener("touchend", (event) => {
+        const now = Date.now();
+        if (now - lastTouchEnd <= 300) {
+            event.preventDefault();
+        }
+        lastTouchEnd = now;
+    }, { passive: false });
+
+    ["courtCard", "playerCard", "benchCard", "playerDetailsCard", "toolbarCard"].forEach((id) => {
+        try {
+            applyCardState(id, localStorage.getItem(CARD_STORAGE_PREFIX + id) === "1");
+        } catch (e) {
+            applyCardState(id, false);
+        }
+    });
+</script>
+
+<script src="{{ url_for('static', filename='theme.js') }}"></script>
+<script src="{{ url_for('static', filename='scout.js') }}"></script>
+</body>
+</html>

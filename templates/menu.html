@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="it">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <title>Menu - Volley Scout</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<main class="container">
+{% set c = coach|default(summary.coach|default({})) %}
+<header class="coach-header" style="background: #fff; border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; box-shadow: 0 2px 8px #0000000f; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+  <div>
+    <h1 style="margin: 0; font-size: 1.35rem;">
+      🏐 {{ c.name or 'Allenatore' }}
+    </h1>
+    <p style="margin: 4px 0 0; color: #555; font-size: 0.92rem;">
+      Ruolo: <strong>{{ c.role or 'Coach' }}</strong>
+      {% if c.id %} · ID: <code>{{ c.id }}</code>{% endif %}
+      · Squadra attiva: <strong>{{ summary.active_team if summary is defined else '' }}</strong>
+    </p>
+  </div>
+  <div>
+    {% if summary is defined %}
+    <small style="color: #666;">DB: <code>{{ summary.db_file }}</code></small>
+    {% endif %}
+  </div>
+</header>
+
+    <!-- SELEZIONE SQUADRA DA CONFIGURAZIONE -->
+    <section>
+        <h2 style="margin-top: 0;">Squadre configurate</h2>
+        <p style="font-size: 0.9rem; opacity: 0.85; margin-top: 0;">Seleziona la squadra con cui avviare o continuare lo scouting.</p>
+
+        {% if teams and teams|length > 0 %}
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 10px;">
+                {% for t in teams %}
+                    {% set t_id = t.id if t.id is defined else loop.index0 %}
+                    {% set t_name = t.team_name if t.team_name is defined else (t.name if t.name is defined else "Squadra " ~ loop.index) %}
+                    {% set is_selected = (team is defined and team and (team.team_name == t_name or (team.id is defined and team.id == t_id))) %}
+
+                    <div class="action" style="display: flex; flex-direction: column; justify-content: space-between; gap: 10px; {{ 'border: 2px solid #ffcc00;' if is_selected else '' }}">
+                        <div>
+                            <strong style="font-size: 1.05rem;">{{ t_name }}</strong>
+                            {% if t.category is defined and t.category %}
+                                <div style="font-size: 0.82rem; opacity: 0.8; margin-top: 2px;">Categoria: {{ t.category }}</div>
+                            {% endif %}
+                            {% if t.players is defined and t.players %}
+                                <div style="font-size: 0.8rem; opacity: 0.75; margin-top: 2px;">{{ t.players|length }} giocatori in rosa</div>
+                            {% endif %}
+                        </div>
+
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                            <a class="button point" href="/scout?team={{ t_id }}" style="flex: 1; text-align: center; min-height: 42px; display: inline-flex; align-items: center; justify-content: center;">
+                                ▶️ Apri Scout
+                            </a>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div class="status">Nessuna squadra trovata nella configurazione.</div>
+        {% endif %}
+    </section>
+
+    <!-- AZIONI RAPIDE -->
+    <section>
+        <h2 style="margin-top: 0;">Accesso rapido</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+            <a class="button point" href="/scout" style="min-height: 46px; display: inline-flex; align-items: center;">
+                🏐 Vai allo Scout corrente
+            </a>
+            <a class="button" href="/report" style="min-height: 46px; display: inline-flex; align-items: center;">
+                📊 Report / Stampa
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<script src="{{ url_for('static', filename='theme.js') }}"></script>
+</body>
+</html>
