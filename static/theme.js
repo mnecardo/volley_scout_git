@@ -17,3 +17,21 @@ function toggleTheme() {
     const preferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     applyTheme(saved || preferred);
 })();
+
+/* Bridge older scout.js calls to the current renderer while the bundled
+   scout.js script loads; the getter resolves the implementation at call time. */
+if (!Object.prototype.hasOwnProperty.call(window, 'render')) {
+    Object.defineProperty(window, 'render', {
+        configurable: true,
+        get() {
+            return window.renderState || window.renderAll;
+        },
+        set(renderer) {
+            Object.defineProperty(window, 'render', {
+                configurable: true,
+                writable: true,
+                value: renderer
+            });
+        }
+    });
+}
