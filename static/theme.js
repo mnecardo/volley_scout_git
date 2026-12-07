@@ -18,6 +18,15 @@ function toggleTheme() {
     applyTheme(saved || preferred);
 })();
 
+// Compatibility bridge for scout.js versions that still call render().
+// Resolve the active renderer when called, after scout.js has loaded.
+if (typeof window.render !== 'function') {
+    window.render = function renderCompatibility() {
+        if (typeof window.renderState === 'function') return window.renderState();
+        if (typeof window.renderAll === 'function') return window.renderAll();
+    };
+}
+
 /* Start gate: retain the choice to start a new match, resume the current one,
    or load a saved match before entering the scouting screen. */
 (function initMatchStartGate() {
@@ -99,8 +108,7 @@ function toggleTheme() {
         });
         startDialog.querySelector('[data-start-action="load"]').addEventListener('click', () => {
             const input = document.querySelector('#importFile');
-            if (!input) return;
-            input.click();
+            if (input) input.click();
         });
         startDialog.querySelector('[data-start-action="continue"]').addEventListener('click', () => {
             hideStartDialog();
@@ -144,8 +152,6 @@ function toggleTheme() {
                 stateReady = true;
                 buildStartDialog();
                 showStartDialog();
-                // The chooser controls entry into scouting; don't open the lineup
-                // panel automatically before the user chooses how to proceed.
                 return new Response(JSON.stringify({...currentMatchState, lineup_required: false}), {
                     status: response.status,
                     statusText: response.statusText,
