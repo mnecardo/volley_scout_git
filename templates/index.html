@@ -6,199 +6,159 @@
     <title>Volley Scout</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     <style>
-        /* Ottimizzazione margini e spazi per visione immediata senza scroll */
-        .container {
-            max-width: 99% !important;
-            padding: 4px 6px !important;
+        .container { max-width: 99% !important; padding: 4px 6px !important; }
+        header { padding: 8px 12px !important; margin-bottom: 8px !important; }
+        .scout-main-grid { display:grid; grid-template-columns:2.2fr 1fr; gap:8px; align-items:start; }
+        .bench-column .bench { display:flex; flex-direction:column; gap:5px; }
+        .bench-column .bench button { width:100%; text-align:left; padding:8px 10px; }
+        #newMatchPanel:not(.hidden) {
+            position:fixed; z-index:1100; top:50%; left:50%; transform:translate(-50%,-50%);
+            width:min(900px, calc(100vw - 24px)); max-height:calc(100vh - 24px); overflow-y:auto;
+            box-shadow:0 0 0 100vmax rgba(5,11,20,.72), 0 12px 40px rgba(0,0,0,.4);
         }
-        header {
-            padding: 8px 12px !important;
-            margin-bottom: 8px !important;
-        }
-        .scout-main-grid {
-            display: grid;
-            grid-template-columns: 2.2fr 1fr;
-            gap: 8px;
-            align-items: start;
-        }
-        .bench-column .bench {
-            display: flex;
-            flex-direction: column;
-            gap: 5px;
-        }
-        .bench-column .bench button {
-            width: 100%;
-            text-align: left;
-            padding: 8px 10px;
-        }
-        @media(max-width: 850px) {
-            .scout-main-grid {
-                grid-template-columns: 1fr;
-            }
-        }
+        #newRosterRows { max-height:38vh; overflow-y:auto; }
+        #newMatchPanel .new-roster-row { display:grid; grid-template-columns:90px minmax(140px,1fr) minmax(130px,.7fr) 42px; gap:8px; margin:6px 0; }
+        #newMatchPanel input, #newMatchPanel select { min-width:0; width:100%; padding:9px; border:1px solid #94a3b8; border-radius:7px; }
+        #newMatchError { min-height:1.4em; color:#b91c1c; font-weight:700; }
+        @media(max-width:850px) { .scout-main-grid { grid-template-columns:1fr; } }
+        @media(max-width:560px) { #newMatchPanel .new-roster-row { grid-template-columns:70px 1fr 38px; } #newMatchPanel .roster-role { grid-column:2; } }
+        :root[data-theme="dark"] #newMatchPanel input, :root[data-theme="dark"] #newMatchPanel select { background:#132238; color:#f1f5f9; border-color:#415a77; }
     </style>
 </head>
 <body>
 <main class="container">
-    
-    <!-- HEADER COMPATTO (Parte alta ridotta) -->
     <header>
-        <div class="topbar" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-            <h1 style="margin: 0; font-size: 1.25rem;">Volley Scout <span style="font-weight: normal; font-size: 1rem; opacity: 0.8;">| {{ team.team_name }}</span></h1>
-            
-            <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-                <!-- Selettore Modalità Scout integrato in alto -->
-                <div class="mode-panel" style="margin: 0; padding: 2px; background: transparent; box-shadow: none;">
-                    <div style="display: flex; gap: 4px;">
-                        <button type="button" data-mode="simple" style="padding: 5px 10px; font-size: 0.75rem;">SEMPLICE</button>
-                        <button type="button" data-mode="full" style="padding: 5px 10px; font-size: 0.75rem;">COMPLETA</button>
-                    </div>
-                </div>
-                <button id="themeToggle" class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="Cambia tema" style="padding: 5px 10px; font-size: 0.75rem;">🌙 Tema</button>
+        <div class="topbar" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+            <h1 style="margin:0;font-size:1.25rem;">Volley Scout <span style="font-weight:normal;font-size:1rem;opacity:.8;">| {{ team.team_name }}</span><small id="matchTeamsLabel" style="display:block;font-size:.78rem;opacity:.8;"></small></h1>
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+                <div class="mode-panel" style="margin:0;padding:2px;background:transparent;box-shadow:none;"><div style="display:flex;gap:4px;">
+                    <button type="button" data-mode="simple" style="padding:5px 10px;font-size:.75rem;">SEMPLICE</button>
+                    <button type="button" data-mode="full" style="padding:5px 10px;font-size:.75rem;">COMPLETA</button>
+                </div></div>
+                <button id="themeToggle" class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="Cambia tema" style="padding:5px 10px;font-size:.75rem;">🌙 Tema</button>
             </div>
         </div>
     </header>
 
-    <!-- GRIGLIA PRINCIPALE: Campo a sinistra, Panchina a destra -->
     <div class="scout-main-grid">
-        
-        <!-- Colonna Sinistra: Campo, Rete con Punteggio e Azioni -->
         <div class="court-column">
-            
-            <!-- Nota rapida ridotta -->
-            <div class="event-note-wrapper" style="margin-bottom: 6px;">
-                <input type="text" id="eventNoteInput" placeholder="Nota opzionale per la prossima azione..." style="width: 100%; padding: 6px 10px; border-radius: 6px; border: 1px solid #cbd5e1; font-size: 0.85rem;">
-            </div>
-
-            <section class="court-wrap" style="margin-bottom: 8px;">
-                <!-- BARRA RETE: Punteggio, Battuta, Bottoni Avversari e Comandi Rapidi -->
-                <div class="net" style="display: flex; justify-content: space-between; align-items: center; padding: 6px 10px; flex-wrap: wrap; gap: 6px;">
-                    
-                    <!-- Sinistra: Punteggio Live + Bottoni Avversari -->
-                    <div style="display: flex; align-items: center; gap: 8px;">
-                        <div style="background: rgba(0,0,0,0.25); padding: 3px 8px; border-radius: 6px; font-size: 0.85rem; display: flex; align-items: center; gap: 4px;">
-                            <span>NOI:</span><strong id="home" style="color: #4ade80;">0</strong>
-                            <span>-</span>
-                            <strong id="away" style="color: #f87171;">0</strong><span>AVV</span>
-                            <small id="set" style="margin-left: 4px; padding: 1px 4px; background: rgba(255,255,255,0.2); border-radius: 4px;">SET 1</small>
-                            <span id="setScores" style="font-size: 0.7rem; margin-left: 2px;"></span>
+            <div class="event-note-wrapper" style="margin-bottom:6px;"><input type="text" id="eventNoteInput" placeholder="Nota opzionale per la prossima azione..." style="width:100%;padding:6px 10px;border-radius:6px;border:1px solid #cbd5e1;"></div>
+            <section class="court-wrap" style="margin-bottom:8px;">
+                <div class="net" style="display:flex;justify-content:space-between;align-items:center;padding:6px 10px;flex-wrap:wrap;gap:6px;">
+                    <div style="display:flex;align-items:center;gap:8px;">
+                        <div style="background:rgba(0,0,0,.25);padding:3px 8px;border-radius:6px;font-size:.85rem;display:flex;align-items:center;gap:4px;">
+                            <span>NOI:</span><strong id="home" style="color:#4ade80;">0</strong><span>-</span><strong id="away" style="color:#f87171;">0</strong><span id="awayTeamShort">AVV</span>
+                            <small id="set" style="margin-left:4px;padding:1px 4px;background:rgba(255,255,255,.2);border-radius:4px;">SET 1</small><span id="setScores" style="font-size:.7rem;margin-left:2px;"></span>
                         </div>
-                        <div style="display: flex; gap: 3px;">
-                            <button type="button" onclick="opponent('point')" class="danger" style="padding: 4px 7px; font-size: 0.7rem;">+ Pt Avv</button>
-                            <button type="button" onclick="opponent('error')" class="point" style="padding: 4px 7px; font-size: 0.7rem;">Err.Avv</button>
-                        </div>
+                        <div style="display:flex;gap:3px;"><button type="button" onclick="opponent('point')" class="danger" style="padding:4px 7px;font-size:.7rem;">+ Pt Avv</button><button type="button" onclick="opponent('error')" class="point" style="padding:4px 7px;font-size:.7rem;">Err.Avv</button></div>
                     </div>
-
-                    <!-- Centro: Chi batte (Serving Badge) -->
-                    <div id="servingBadge" class="serving-badge" style="margin: 0; padding: 3px 8px; font-size: 0.7rem;"></div>
-
-                    <!-- Destra: Comandi Rapidi Partita -->
-                    <div style="display: flex; gap: 3px; flex-wrap: wrap;">
-                        <button type="button" onclick="rotate()" style="padding: 4px 7px; font-size: 0.7rem;">↻ Ruota</button>
-                        <button type="button" onclick="undo()" style="padding: 4px 7px; font-size: 0.7rem;">↶ Annulla</button>
-                        <button type="button" onclick="closeSet()" style="padding: 4px 7px; font-size: 0.7rem; background: #0369a1; color: #fff;">🏁 Chiudi Set</button>
-						<button type="button" class="danger" onclick="closeMatch()">🏁 Chiudi Partita</button>
-                    </div>
+                    <div id="servingBadge" class="serving-badge" style="margin:0;padding:3px 8px;font-size:.7rem;"></div>
+                    <div style="display:flex;gap:3px;flex-wrap:wrap;"><button type="button" onclick="rotate()" style="padding:4px 7px;font-size:.7rem;">↻ Ruota</button><button type="button" onclick="undo()" style="padding:4px 7px;font-size:.7rem;">↶ Annulla</button><button type="button" onclick="closeSet()" style="padding:4px 7px;font-size:.7rem;background:#0369a1;color:#fff;">🏁 Chiudi Set</button><button type="button" class="danger" onclick="closeMatch()">🏁 Chiudi Partita</button></div>
                 </div>
-
-                <!-- CAMPO 6 ZONE -->
-                <div class="court">
-                    <button class="zone" data-zone="Z4"></button>
-                    <button class="zone" data-zone="Z3"></button>
-                    <button class="zone" data-zone="Z2"></button>
-                    <button class="zone" data-zone="Z5"></button>
-                    <button class="zone" data-zone="Z6"></button>
-                    <button class="zone" data-zone="Z1"></button>
-                </div>
+                <div class="court"><button class="zone" data-zone="Z4"></button><button class="zone" data-zone="Z3"></button><button class="zone" data-zone="Z2"></button><button class="zone" data-zone="Z5"></button><button class="zone" data-zone="Z6"></button><button class="zone" data-zone="Z1"></button></div>
             </section>
-
-            <!-- AZIONI GIOCATORE SELEZIONATO -->
-            <section style="margin-bottom: 8px; padding: 10px;">
-                <h2 id="selected" style="margin: 0 0 6px 0; font-size: 1rem;">Giocatore</h2>
-                <div id="actions" class="actions"></div>
-            </section>
-
-            <div id="status" class="status" style="margin-bottom: 0; padding: 8px 12px; font-size: 0.85rem;">Seleziona una zona in campo</div>
+            <section style="margin-bottom:8px;padding:10px;"><h2 id="selected" style="margin:0 0 6px;font-size:1rem;">Giocatore</h2><div id="actions" class="actions"></div></section>
+            <div id="status" class="status" style="margin-bottom:0;padding:8px 12px;font-size:.85rem;">Seleziona una zona in campo</div>
         </div>
-
-        <!-- Colonna Destra: Panchina e Sostituzioni sempre visibili -->
-        <div class="bench-column">
-            <section style="margin-bottom: 0; padding: 10px;">
-                <h2 style="margin: 0 0 4px 0; font-size: 1rem;">Panchina</h2>
-                <p style="font-size: 0.75rem; margin: 0 0 8px 0; opacity: 0.8;">Tocca zona in campo, poi panchina.</p>
-                <div id="bench" class="bench"></div>
-            </section>
-        </div>
-
+        <div class="bench-column"><section style="margin-bottom:0;padding:10px;"><h2 style="margin:0 0 4px;font-size:1rem;">Panchina</h2><p style="font-size:.75rem;margin:0 0 8px;opacity:.8;">Tocca zona in campo, poi panchina.</p><div id="bench" class="bench"></div></section></div>
     </div>
 
-    <!-- Pannelli Modali Nascosti -->
-    <section id="newMatchPanel" class="new-match-panel hidden">
-        <h2>Nuova partita</h2>
-        <p>Imposta la nuova rosa. Dopo il salvataggio passerai alla formazione iniziale del SET 1.</p>
-        <label class="team-name-field">
-            Nome squadra
-            <input id="newTeamName" type="text" placeholder="Mia Squadra">
-        </label>
-        <div class="roster-editor-head">
-            <h3>Roster</h3>
-            <button type="button" onclick="addRosterRow()">+ Giocatore</button>
-        </div>
+    <section id="newMatchPanel" class="new-match-panel hidden" role="dialog" aria-modal="true" aria-labelledby="newMatchTitle">
+        <h2 id="newMatchTitle">Configurazione nuova partita</h2>
+        <p>Inserisci i nomi delle squadre, controlla la rosa, poi assegna i sei giocatori alle zone e scegli chi serve per primo.</p>
+        <label class="team-name-field">Squadra di casa<input id="newTeamName" type="text" placeholder="Mia Squadra" autocomplete="organization"></label>
+        <label class="team-name-field" style="display:block;margin-top:10px;">Squadra avversaria<input id="newOpponentName" type="text" placeholder="Avversari" autocomplete="organization"></label>
+        <div class="roster-editor-head" style="display:flex;justify-content:space-between;align-items:center;gap:8px;"><h3>Verifica rosa (numero univoco, da 1 a 99)</h3><button type="button" onclick="addRosterRow()">+ Giocatore</button></div>
         <div id="newRosterRows" class="new-roster-rows"></div>
-        <div class="lineup-actions">
-            <button type="button" onclick="cancelNewMatch()">Annulla</button>
-            <button type="button" class="point" onclick="createNewMatch()">Crea partita</button>
-        </div>
+        <div id="newMatchError" role="alert" aria-live="polite"></div>
+        <div class="lineup-actions" style="gap:8px;"><button type="button" onclick="cancelNewMatch()">Annulla</button><button type="button" class="point" onclick="createNewMatch()">Conferma rosa e imposta formazione</button></div>
     </section>
 
     <section id="lineupPanel" class="lineup-panel hidden">
-        <div class="lineup-head">
-            <h2 id="lineupTitle">Formazione iniziale</h2>
-            <p>Trascina i giocatori dalla rosa nelle 6 posizioni.</p>
-        </div>
-        <div class="lineup-editor">
-            <div>
-                <div class="lineup-net">RETE</div>
-                <div class="lineup-court">
-                    <div class="lineup-zone" data-drop-zone="Z4"><b>Z4</b><div class="lineup-slot"></div></div>
-                    <div class="lineup-zone" data-drop-zone="Z3"><b>Z3</b><div class="lineup-slot"></div></div>
-                    <div class="lineup-zone" data-drop-zone="Z2"><b>Z2</b><div class="lineup-slot"></div></div>
-                    <div class="lineup-zone" data-drop-zone="Z5"><b>Z5</b><div class="lineup-slot"></div></div>
-                    <div class="lineup-zone" data-drop-zone="Z6"><b>Z6</b><div class="lineup-slot"></div></div>
-                    <div class="lineup-zone" data-drop-zone="Z1"><b>Z1</b><div class="lineup-slot"></div></div>
-                </div>
-            </div>
-            <div>
-                <h3>Rosa</h3>
-                <div id="lineupRoster" class="lineup-roster"></div>
-            </div>
-        </div>
-        <div class="serve-selector">
-            <strong>Chi batte per primo?</strong>
-            <button type="button" data-serving="home" onclick="selectInitialServing('home')">🏐 NOI</button>
-            <button type="button" data-serving="away" onclick="selectInitialServing('away')">🏐 AVVERSARI</button>
-        </div>
-        <div class="lineup-actions" style="gap: 8px; flex-wrap: wrap;">
-            <button type="button" onclick="rotateLineup('left')">↺ Ruota sinistra</button>
-            <button type="button" onclick="rotateLineup('right')">↻ Ruota destra</button>
-            <button type="button" onclick="clearLineup()">Svuota</button>
-            <button type="button" class="point" onclick="confirmLineup()">Conferma</button>
-        </div>
+        <div class="lineup-head"><h2 id="lineupTitle">Formazione iniziale</h2><p>Assegna un giocatore diverso a ogni zona (trascina o seleziona e poi tocca la zona).</p></div>
+        <div class="lineup-editor"><div><div class="lineup-net">RETE</div><div class="lineup-court">
+            <div class="lineup-zone" data-drop-zone="Z4"><b>Z4</b><div class="lineup-slot"></div></div><div class="lineup-zone" data-drop-zone="Z3"><b>Z3</b><div class="lineup-slot"></div></div><div class="lineup-zone" data-drop-zone="Z2"><b>Z2</b><div class="lineup-slot"></div></div><div class="lineup-zone" data-drop-zone="Z5"><b>Z5</b><div class="lineup-slot"></div></div><div class="lineup-zone" data-drop-zone="Z6"><b>Z6</b><div class="lineup-slot"></div></div><div class="lineup-zone" data-drop-zone="Z1"><b>Z1</b><div class="lineup-slot"></div></div>
+        </div></div><div><h3>Rosa disponibile</h3><div id="lineupRoster" class="lineup-roster"></div></div></div>
+        <div class="serve-selector"><strong>Chi batte per primo?</strong><button type="button" data-serving="home" onclick="selectInitialServing('home')">🏐 NOI</button><button type="button" data-serving="away" onclick="selectInitialServing('away')">🏐 AVVERSARI</button></div>
+        <div class="lineup-actions" style="gap:8px;flex-wrap:wrap;"><button type="button" onclick="rotateLineup('left')">↺ Ruota sinistra</button><button type="button" onclick="rotateLineup('right')">↻ Ruota destra</button><button type="button" onclick="clearLineup()">Svuota</button><button type="button" class="point" onclick="confirmLineup()">Conferma formazione e servizio</button></div>
     </section>
 
-    <!-- Toolbar Inferiore (Solo Salvataggi e Nuova Partita) -->
-    <footer class="toolbar" style="margin-top: 10px; padding: 10px 14px;">
-        <button type="button" onclick="document.querySelector('#importFile').click()">📂 Carica OVS / Riprendi</button>
-			<input type="file" id="importFile" accept=".json,.ovs.json" style="display:none" onchange="loadGameFile(event)">
-		<button onclick="saveGame()">Salva JSON</button>
-        <button onclick="saveOvs()">Salva OVS</button>
-		
-        <a class="button" href="/report">Report / Stampa</a>
-        <button class="danger" onclick="openNewMatchPanel()">Nuova partita</button>
-    </footer>
-
+    <footer class="toolbar" style="margin-top:10px;padding:10px 14px;"><button type="button" onclick="document.querySelector('#importFile').click()">📂 Carica OVS / Riprendi</button><input type="file" id="importFile" accept=".json,.ovs.json,.ovs" style="display:none" onchange="loadGameFile(event)"><button type="button" onclick="saveGame()">Salva JSON</button><button type="button" onclick="saveOvs()">Salva OVS</button><a class="button" href="/report">Report / Stampa</a><button type="button" class="danger" onclick="openNewMatchPanel()">Nuova partita</button></footer>
 </main>
 <script src="{{ url_for('static', filename='theme.js') }}"></script>
 <script src="{{ url_for('static', filename='scout.js') }}"></script>
+<script>
+(() => {
+    const opponentKey = 'volleyScoutOpponentName';
+    const nativeFetch = window.fetch.bind(window);
+    const setError = message => { const el = document.querySelector('#newMatchError'); if (el) el.textContent = message || ''; };
+    const updateNames = (home, away) => {
+        const homeName = home || document.querySelector('#newTeamName')?.value.trim() || '{{ team.team_name|e }}';
+        const awayName = away || document.querySelector('#newOpponentName')?.value.trim() || localStorage.getItem(opponentKey) || 'Avversari';
+        const label = document.querySelector('#matchTeamsLabel');
+        if (label) label.textContent = `${homeName} · ${awayName}`;
+        const short = document.querySelector('#awayTeamShort');
+        if (short) short.textContent = awayName;
+    };
+    const originalFetch = window.fetch;
+    window.fetch = async (input, init = {}) => {
+        const url = new URL(typeof input === 'string' ? input : input.url, location.href);
+        const method = String(init.method || (typeof input !== 'string' && input.method) || 'GET').toUpperCase();
+        if (method === 'POST' && url.pathname === '/api/new-match' && init.body) {
+            const payload = JSON.parse(init.body);
+            payload.opponent_name = document.querySelector('#newOpponentName')?.value.trim() || 'Avversari';
+            localStorage.setItem(opponentKey, payload.opponent_name);
+            init = {...init, body: JSON.stringify(payload)};
+        }
+        const response = await nativeFetch(input, init);
+        if (method === 'POST' && url.pathname === '/api/new-match' && response.ok) {
+            try { const payload = await response.clone().json(); updateNames(payload.team_name, payload.opponent_name); } catch (e) {}
+        }
+        return response;
+    };
+    void originalFetch;
+
+    const originalOpen = window.openNewMatchPanel;
+    if (typeof originalOpen === 'function') {
+        window.openNewMatchPanel = function(...args) {
+            setError('');
+            const result = originalOpen.apply(this, args);
+            const awayInput = document.querySelector('#newOpponentName');
+            if (awayInput) awayInput.value = localStorage.getItem(opponentKey) || '';
+            const panel = document.querySelector('#newMatchPanel');
+            if (panel) panel.scrollTop = 0;
+            updateNames();
+            document.querySelector('#newTeamName')?.focus();
+            return result;
+        };
+    }
+    const originalCreate = window.createNewMatch;
+    if (typeof originalCreate === 'function') {
+        window.createNewMatch = function(...args) {
+            const rows = [...document.querySelectorAll('#newRosterRows .new-roster-row')];
+            const used = new Set();
+            let count = 0;
+            for (const row of rows) {
+                const numberText = row.querySelector('.roster-number')?.value.trim() || '';
+                const name = row.querySelector('.roster-name')?.value.trim() || '';
+                if (!numberText && !name) continue;
+                const number = Number(numberText);
+                if (!Number.isInteger(number) || number < 1 || number > 99) { setError('Ogni giocatore deve avere un numero valido da 1 a 99.'); return; }
+                if (!name) { setError(`Inserisci il nome del giocatore #${number}.`); return; }
+                if (used.has(number)) { setError(`Numero di maglia duplicato: #${number}.`); return; }
+                used.add(number); count++;
+            }
+            if (count < 6) { setError('Inserisci almeno 6 giocatori completi prima di proseguire.'); return; }
+            setError('');
+            localStorage.setItem(opponentKey, document.querySelector('#newOpponentName')?.value.trim() || 'Avversari');
+            updateNames();
+            return originalCreate.apply(this, args);
+        };
+    }
+    document.querySelector('#newTeamName')?.addEventListener('input', () => updateNames());
+    document.querySelector('#newOpponentName')?.addEventListener('input', () => updateNames());
+    updateNames();
+})();
+</script>
 </body>
 </html>

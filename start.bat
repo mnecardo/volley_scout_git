@@ -9,18 +9,10 @@ if not exist .venv (
     python -m venv .venv
 )
 
-echo Attivazione ambiente virtuale...
 call .venv\Scripts\activate.bat
+if exist requirements.txt python -m pip install -r requirements.txt
 
-echo Controllo e aggiornamento dipendenze...
-python -m pip install --upgrade pip >nul 2>&1
-if exist requirements.txt (
-    python -m pip install -r requirements.txt >nul 2>&1
-)
-
-echo Apertura automatica del browser...
-start http://127.0.0.1:5000
-
-echo Avvio server Flask in corso...
-python app.py
+start "Volley Scout" http://127.0.0.1:5000
+echo Avvio server Flask (app_plugin.py)...
+python app_plugin.py
 pause
