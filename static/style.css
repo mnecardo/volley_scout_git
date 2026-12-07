@@ -544,3 +544,28 @@ button:hover{
     background-color: #7f1d1d;
     color: #fecaca;
 }
+
+/* Formazione iniziale mostrata come popup sopra la schermata partita. */
+#lineupPanel:not(.hidden){
+    position: fixed;
+    z-index: 1000;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(1100px, calc(100vw - 24px));
+    max-height: calc(100vh - 24px);
+    overflow-y: auto;
+    box-shadow: 0 0 0 100vmax rgba(5, 11, 20, 0.68),
+                0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+@media(max-width: 650px){
+    #lineupPanel:not(.hidden){
+        width: calc(100vw - 16px);
+        max-height: calc(100vh - 16px);
+    }
+
+    #lineupPanel .lineup-editor{
+        grid-template-columns: 1fr;
+    }
+}
