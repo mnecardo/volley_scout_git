@@ -159,31 +159,32 @@ if (typeof window.render !== 'function') {
     }
 })();
 
-/* The new-match setup asks for both teams and the full roster before lineup. */
-(function addOpponentTeamToNewMatchSetup() {
-    const storageKey = 'volleyScoutOpponentName';
+/* Add opponent-team details and make new-match setup a modal configuration flow. */
+(function configureNewMatchFlow() {
+    const opponentStorageKey = 'volleyScoutOpponentName';
 
     function setupOpponentField() {
         const panel = document.querySelector('#newMatchPanel');
         const homeInput = document.querySelector('#newTeamName');
-        if (!panel || !homeInput || document.querySelector('#newOpponentName')) return;
+        if (!panel || !homeInput) return;
 
-        const homeLabel = homeInput.closest('label');
-        if (homeLabel) {
-            const labelText = homeLabel.firstChild;
-            if (labelText && labelText.nodeType === Node.TEXT_NODE) labelText.textContent = 'Squadra di casa';
-        }
-
-        const opponentLabel = document.createElement('label');
-        opponentLabel.className = 'team-name-field';
-        opponentLabel.style.display = 'block';
-        opponentLabel.style.marginTop = '10px';
-        opponentLabel.innerHTML = 'Squadra avversaria<input id="newOpponentName" type="text" placeholder="Avversari" autocomplete="organization">';
-        homeInput.closest('label')?.insertAdjacentElement('afterend', opponentLabel);
-        const opponentInput = document.querySelector('#newOpponentName');
-        if (opponentInput) {
-            opponentInput.value = localStorage.getItem(storageKey) || '';
-            opponentInput.addEventListener('input', () => localStorage.setItem(storageKey, opponentInput.value.trim()));
+        if (!document.querySelector('#newOpponentName')) {
+            const homeLabel = homeInput.closest('label');
+            if (homeLabel) {
+                const labelText = homeLabel.firstChild;
+                if (labelText && labelText.nodeType === Node.TEXT_NODE) labelText.textContent = 'Squadra di casa';
+            }
+            const opponentLabel = document.createElement('label');
+            opponentLabel.className = 'team-name-field';
+            opponentLabel.style.display = 'block';
+            opponentLabel.style.marginTop = '10px';
+            opponentLabel.innerHTML = 'Squadra avversaria<input id="newOpponentName" type="text" placeholder="Avversari" autocomplete="organization">';
+            homeInput.closest('label')?.insertAdjacentElement('afterend', opponentLabel);
+            const opponentInput = document.querySelector('#newOpponentName');
+            if (opponentInput) {
+                opponentInput.value = localStorage.getItem(opponentStorageKey) || '';
+                opponentInput.addEventListener('input', () => localStorage.setItem(opponentStorageKey, opponentInput.value.trim()));
+            }
         }
 
         if (!document.querySelector('#matchTeamsLabel')) {
@@ -197,33 +198,100 @@ if (typeof window.render !== 'function') {
                 title.insertAdjacentElement('afterend', teamsLabel);
             }
         }
-        updateTeamsLabel();
     }
 
-    function updateTeamsLabel(homeName) {
+    function showPanelAsModal() {
+        const panel = document.querySelector('#newMatchPanel');
+        if (!panel) return;
+        Object.assign(panel.style, {
+            position: 'fixed', zIndex: '1100', top: '50%', left: '50%',
+            transform: 'translate(-50%, -50%)', width: 'min(900px, calc(100vw - 24px))',
+            maxHeight: 'calc(100vh - 24px)', overflowY: 'auto',
+            boxShadow: '0 0 0 100vmax rgba(5, 11, 20, 0.68), 0 12px 40px rgba(0,0,0,.4)'
+        });
+        panel.setAttribute('role', 'dialog');
+        panel.setAttribute('aria-modal', 'true');
+        panel.setAttribute('aria-labelledby', 'newMatchTitle');
+        const title = panel.querySelector('h2');
+        if (title) title.id = 'newMatchTitle';
+    }
+
+    function refreshTeamNames(homeName) {
         const label = document.querySelector('#matchTeamsLabel');
         if (!label) return;
         const home = homeName || document.querySelector('#newTeamName')?.value.trim() || 'Squadra di casa';
-        const away = localStorage.getItem(storageKey) || 'Avversari';
+        const away = document.querySelector('#newOpponentName')?.value.trim() || localStorage.getItem(opponentStorageKey) || 'Avversari';
         label.textContent = `${home} · ${away}`;
     }
 
-    const previousFetch = window.fetch.bind(window);
-    window.fetch = async function(input, init = {}) {
-        const url = new URL(typeof input === 'string' ? input : input.url, window.location.href);
-        const method = String(init.method || (typeof input !== 'string' && input.method) || 'GET').toUpperCase();
-        if (method === 'POST' && url.pathname === '/api/new-match' && init.body) {
-            try {
-                const payload = JSON.parse(init.body);
-                payload.opponent_name = document.querySelector('#newOpponentName')?.value.trim() || 'Avversari';
-                localStorage.setItem(storageKey, payload.opponent_name);
-                init = {...init, body: JSON.stringify(payload)};
-                updateTeamsLabel(payload.team_name);
-            } catch (e) {}
+    function validateRoster() {
+        const rows = [...document.querySelectorAll('#newRosterRows .new-roster-row')];
+        const players = [];
+        const seenNumbers = new Set();
+        for (const row of rows) {
+            const numberValue = row.querySelector('.roster-number')?.value.trim() || '';
+            const name = row.querySelector('.roster-name')?.value.trim() || '';
+            const role = row.querySelector('.roster-role')?.value || '';
+            if (!numberValue && !name) continue;
+            const number = Number(numberValue);
+            if (!Number.isInteger(number) || number < 1 || number > 99) {
+                window.status?.('Inserisci un numero di maglia valido (1–99) per ogni giocatore.');
+                return false;
+            }
+            if (!name) {
+                window.status?.(`Inserisci il nome del giocatore #${number}.`);
+                return false;
+            }
+            if (seenNumbers.has(number)) {
+                window.status?.(`Numero di maglia duplicato: #${number}.`);
+                return false;
+            }
+            seenNumbers.add(number);
+            players.push({number, name, role});
         }
-        return previousFetch(input, init);
-    };
+        if (players.length < 6) {
+            window.status?.('La rosa deve contenere almeno 6 giocatori completi.');
+            return false;
+        }
+        return true;
+    }
 
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setupOpponentField, {once:true});
-    else setupOpponentField();
+    function patchMatchSetup() {
+        setupOpponentField();
+        showPanelAsModal();
+        if (typeof window.openNewMatchPanel === 'function' && !window.openNewMatchPanel.__modalPatched) {
+            const originalOpen = window.openNewMatchPanel;
+            const wrappedOpen = function(...args) {
+                setupOpponentField();
+                showPanelAsModal();
+                const result = originalOpen.apply(this, args);
+                showPanelAsModal();
+                refreshTeamNames();
+                return result;
+            };
+            wrappedOpen.__modalPatched = true;
+            window.openNewMatchPanel = wrappedOpen;
+        }
+        if (typeof window.createNewMatch === 'function' && !window.createNewMatch.__rosterValidated) {
+            const originalCreate = window.createNewMatch;
+            const wrappedCreate = function(...args) {
+                if (!validateRoster()) return;
+                const opponentName = document.querySelector('#newOpponentName')?.value.trim() || 'Avversari';
+                localStorage.setItem(opponentStorageKey, opponentName);
+                refreshTeamNames(document.querySelector('#newTeamName')?.value.trim());
+                return originalCreate.apply(this, args);
+            };
+            wrappedCreate.__rosterValidated = true;
+            window.createNewMatch = wrappedCreate;
+        }
+        document.querySelector('#newTeamName')?.addEventListener('input', () => refreshTeamNames());
+        document.querySelector('#newOpponentName')?.addEventListener('input', () => refreshTeamNames());
+        refreshTeamNames();
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', patchMatchSetup, {once: true});
+    } else {
+        patchMatchSetup();
+    }
 })();
