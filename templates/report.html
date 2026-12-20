@@ -26,6 +26,7 @@
     <div class="mode-selector">
         <button type="button" id="btnSimple" class="active" onclick="switchReportMode('simple')">Vista Semplice (Punti & Errori)</button>
         <button type="button" id="btnFull" onclick="switchReportMode('full')">Vista Completa (Dettaglio Tecnica)</button>
+        <button type="button" onclick="downloadReportHtml()">Scarica HTML</button>
         <a href="/" class="button" style="margin-left: auto; background: #34444f; color: #fff; text-decoration: none; display: inline-flex; align-items: center; padding: 8px 13px; border-radius: 8px;">← Torna al campo</a>
     </div>
 
@@ -147,6 +148,37 @@
             btnFull.classList.add('active');
             btnSimple.classList.remove('active');
         }
+    }
+
+    async function downloadReportHtml() {
+        const clone = document.documentElement.cloneNode(true);
+        clone.querySelectorAll('script').forEach((node) => node.remove());
+        clone.querySelectorAll('.mode-selector').forEach((node) => node.remove());
+        clone.querySelectorAll('link[rel="stylesheet"]').forEach((node) => node.remove());
+
+        let baseCss = '';
+        try {
+            const response = await fetch('{{ url_for("static", filename="style.css") }}', { cache: 'no-store' });
+            if (response.ok) baseCss = await response.text();
+        } catch (error) {
+            baseCss = '';
+        }
+
+        const reportCss = document.querySelector('head > style')?.textContent || '';
+        const style = document.createElement('style');
+        style.textContent = `${baseCss}\n${reportCss}`;
+        clone.querySelector('head').appendChild(style);
+
+        const stamp = new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-');
+        const blob = new Blob(['<!doctype html>\n' + clone.outerHTML], {
+            type: 'text/html;charset=utf-8'
+        });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = `report-volley-scout-${stamp}.html`;
+        link.click();
+        URL.revokeObjectURL(url);
     }
 </script>
 </body>

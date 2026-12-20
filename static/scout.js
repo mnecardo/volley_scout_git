@@ -582,6 +582,11 @@ function chooseNewMatch() {
   status('Nuova partita: imposta la formazione iniziale e chi batte per primo.');
 }
 
+function status(message) {
+  const statusEl = document.querySelector("#status");
+  if (statusEl) statusEl.textContent = message;
+}
+
 function triggerLoadOvsFromStart() {
   const input = document.querySelector('#startOvsFileInput');
   if (input) input.click();
@@ -612,6 +617,10 @@ async function handleStartOvsFile(event) {
       return;
     }
 
+    if (payload.player_notes && typeof payload.player_notes === "object") {
+      playerNotes = { ...playerNotes, ...payload.player_notes };
+      savePlayerNotesToStorage();
+    }
     state = data;
     matchSessionReady = true;
     showStartMatchModal(false);

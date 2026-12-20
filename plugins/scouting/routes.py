@@ -758,6 +758,69 @@ def list_saved_matches():
     return jsonify(files_info.get("exports", []))
 
 
+@scouting_bp.post("/api/load-match")
+def load_match_from_upload():
+    """Carica un file JSON/OVS inviato dal browser dalla sezione Recupera file."""
+    global state
+    data = request.json or {}
+    team_slug = str(request.args.get("team") or "").strip()
+
+    if team_slug:
+        set_active_team_code(team_slug)
+
+    slug = get_active_team_code()
+
+    if data.get("file_format") == "volley-scout-ovs":
+        match_info = data.get("match", {})
+        current_state = data.get("current_state", {})
+        match_score = match_info.get("current_score", {})
+
+        if current_state and "court" in current_state:
+            court = current_state.get("court", {})
+            bench = current_state.get("bench", [])
+        else:
+            team = load_team(slug)
+            players = data.get("roster", team.get("players", []))
+            by_number = {int(p["number"]): p for p in players if p.get("number") is not None}
+            starting = data.get("starting_lineup", team.get("starting_lineup", {}))
+            court = {
+                zone: by_number[int(number)].copy()
+                for zone, number in starting.items()
+                if int(number) in by_number
+            }
+            on_court_numbers = {int(p["number"]) for p in court.values()}
+            bench = [
+                p.copy()
+                for p in players
+                if p.get("number") is not None and int(p["number"]) not in on_court_numbers
+            ]
+
+        state = {
+            "set": match_info.get("current_set", 1),
+            "home": match_score.get("home", 0),
+            "away": match_score.get("visiting", 0),
+            "events": data.get("plays", []),
+            "set_scores": match_info.get("set_scores", []),
+            "court": court,
+            "bench": bench,
+            "lineup_required": False,
+            "serving": match_info.get("serving", "home"),
+        }
+    else:
+        state = dict(data)
+        state.setdefault("set", 1)
+        state.setdefault("home", 0)
+        state.setdefault("away", 0)
+        state.setdefault("events", [])
+        state.setdefault("set_scores", [])
+        state.setdefault("court", {})
+        state.setdefault("bench", [])
+        state.setdefault("lineup_required", False)
+        state.setdefault("serving", "home")
+
+    return jsonify(state)
+
+
 @scouting_bp.post("/api/load-saved-match")
 def load_saved_match():
     """Carica una partita salvata dalla cartella exports/ della squadra attiva"""
@@ -903,4 +966,4 @@ def report():
             eval_val = e.get("evaluation")
             if eval_val in stats[key][skill]:
                 stats[key][skill][eval_val] += 1
-    return render_template("report.html", state=state, stats=stats, team=load_team())
+    return render_template("report.html", state=state, stats=stats, team=load_team())
