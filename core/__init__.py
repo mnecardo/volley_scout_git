@@ -1,7 +1,7 @@
 import json
 import sqlite3
 from pathlib import Path
-from flask import Flask
+from flask import Flask, request
 
 
 def create_app():
@@ -11,6 +11,17 @@ def create_app():
         static_folder=str(base_dir / "static"),
         template_folder=str(base_dir / "templates"),
     )
+
+    @app.after_request
+    def prevent_stale_content(response):
+        if (
+            request.path.startswith("/static/")
+            or response.headers.get("Content-Type", "").startswith("text/html")
+        ):
+            response.headers["Cache-Control"] = "no-store, no-cache, must-revalidate, max-age=0"
+            response.headers["Pragma"] = "no-cache"
+            response.headers["Expires"] = "0"
+        return response
 
     # 1. Caricamento configurazione globale (dati coach, teams, plugins)
     config_path = base_dir / "config.json"
