@@ -151,11 +151,6 @@
     }
 
     async function downloadReportHtml() {
-        const clone = document.documentElement.cloneNode(true);
-        clone.querySelectorAll('script').forEach((node) => node.remove());
-        clone.querySelectorAll('.mode-selector').forEach((node) => node.remove());
-        clone.querySelectorAll('link[rel="stylesheet"]').forEach((node) => node.remove());
-
         let baseCss = '';
         try {
             const response = await fetch('{{ url_for("static", filename="style.css") }}', { cache: 'no-store' });
@@ -164,13 +159,27 @@
             baseCss = '';
         }
 
-        const reportCss = document.querySelector('head > style')?.textContent || '';
-        const style = document.createElement('style');
-        style.textContent = `${baseCss}\n${reportCss}`;
-        clone.querySelector('head').appendChild(style);
+        let reportHtml = '';
+        try {
+            const response = await fetch('/report?download=1', { cache: 'no-store' });
+            if (!response.ok) throw new Error('Report non disponibile');
+            reportHtml = await response.text();
+        } catch (error) {
+            throw error;
+        }
+
+        const parser = new DOMParser();
+        const documentClone = parser.parseFromString(reportHtml, 'text/html');
+        documentClone.querySelectorAll('script').forEach((node) => node.remove());
+        documentClone.querySelectorAll('.mode-selector').forEach((node) => node.remove());
+        documentClone.querySelectorAll('link[rel="stylesheet"]').forEach((node) => node.remove());
+
+        const style = documentClone.createElement('style');
+        style.textContent = baseCss;
+        documentClone.querySelector('head').appendChild(style);
 
         const stamp = new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-');
-        const blob = new Blob(['<!doctype html>\n' + clone.outerHTML], {
+        const blob = new Blob(['<!doctype html>\n' + documentClone.documentElement.outerHTML], {
             type: 'text/html;charset=utf-8'
         });
         const url = URL.createObjectURL(blob);
